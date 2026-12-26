@@ -1,0 +1,2368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b2820">
+<title>KOMETA Super V8.1 Final — Margin Guardrail, Retail vs B2B & Live Badges</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#10392d;
+  --forest2:#1a5342;
+  --forest-deep:#0b2820;
+  --mint:#e2f3ea;
+  --lime:#c9eb9e;
+  --lime-hover:#daf4b8;
+  --ink:#14221c;
+  --muted:#64736b;
+  --paper:#f6f7f2;
+  --white:#ffffff;
+  --line:#e4e9e2;
+  --gold:#d99b26;
+  --red:#c9564a;
+  --blue:#3b71a8;
+  --shadow-sm:0 4px 14px rgba(16,57,45,.05);
+  --shadow-md:0 18px 46px rgba(16,57,45,.09);
+  --shadow-lg:0 24px 60px rgba(11,40,32,.18);
+  --font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:14px/1.55 var(--font);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;border:0;transition:all .18s ease}
+button:active{transform:scale(.98)}
+
+/* Top Ecosystem Bar */
+.topline{
+  height:42px;background:var(--forest-deep);color:#d3e5dc;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 4%;font-size:11px;letter-spacing:.03em;
+  position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topline-left{display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pulse-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(201,235,158,.22);flex-shrink:0}
+.top-actions{display:flex;gap:6px;align-items:center}
+.top-actions button{background:rgba(255,255,255,.08);color:#d7e7df;padding:5px 12px;border-radius:8px;font-size:11px;font-weight:600}
+.top-actions button:hover{background:rgba(255,255,255,.15);color:#fff}
+.top-actions button.active{background:var(--lime);color:var(--forest-deep);font-weight:800}
+.top-actions button.reset{background:transparent;border:1px solid rgba(255,150,140,.35);color:#ffb3ab}
+.top-actions button.reset:hover{background:rgba(201,86,74,.2)}
+
+/* Storefront Header */
+.mart-header{
+  height:74px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;
+  padding:0 4%;position:sticky;top:42px;z-index:90;
+}
+.brand{display:flex;align-items:center;gap:12px;cursor:pointer}
+.mark{
+  width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(135deg,var(--forest),var(--forest2));
+  color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:18px;
+  box-shadow:0 4px 12px rgba(16,57,45,.2);
+}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:-.04em;color:var(--forest);line-height:1.1}
+.brand-sub{font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.nav{display:flex;gap:5px;align-items:center}
+.nav button{background:transparent;color:#5a6961;padding:9px 13px;border-radius:10px;font-size:12.5px;font-weight:600}
+.nav button:hover{background:#edf5f0;color:var(--forest)}
+.nav button.active{background:var(--mint);color:var(--forest);font-weight:700}
+.nav button.cart-pill{background:var(--forest);color:#fff;padding:9px 15px;display:flex;align-items:center;gap:7px}
+.nav button.cart-pill:hover{background:var(--forest2)}
+.cart-badge{background:var(--lime);color:var(--forest-deep);font-size:11px;font-weight:800;padding:1px 7px;border-radius:99px}
+
+/* Cutoff Countdown Strip */
+.cutoff-strip{
+  background:var(--mint);color:var(--forest);padding:9px 4%;
+  display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:12px;font-weight:600;border-bottom:1px solid #cce6d7;
+}
+.timer-pill{background:var(--forest);color:var(--lime);padding:3px 10px;border-radius:99px;font-weight:800;font-variant-numeric:tabular-nums;font-size:11.5px}
+
+/* Hero Section */
+.hero{
+  background:linear-gradient(135deg,#0d3227 0%,#144536 60%,#1b5845 100%);
+  color:#fff;position:relative;overflow:hidden;padding:58px 4% 58px;
+}
+.hero::before{
+  content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(201,235,158,.12);
+  border-radius:50%;right:2%;top:-190px;
+  box-shadow:0 0 0 50px rgba(201,235,158,.03),0 0 0 100px rgba(201,235,158,.02);
+  pointer-events:none;
+}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--lime);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}
+.hero h1{font-size:clamp(32px,4vw,52px);line-height:1.06;letter-spacing:-.045em;margin:14px 0 16px;font-weight:800}
+.hero p{color:#d0e3da;max-width:540px;font-size:15px;line-height:1.65}
+.hero-buttons{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.btn{border-radius:11px;padding:11px 18px;font-weight:700;font-size:12.5px;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.btn-lime{background:var(--lime);color:var(--forest-deep)}
+.btn-lime:hover{background:var(--lime-hover);box-shadow:0 6px 18px rgba(201,235,158,.25)}
+.btn-ghost{background:rgba(255,255,255,.09);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-forest:hover{background:var(--forest2)}
+.btn-outline{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-outline:hover{background:#f1f4f0}
+.btn-danger{background:var(--red);color:#fff}
+.btn-wa{background:#16a34a;color:#fff}
+.btn-wa:hover{background:#15803d}
+.btn-sm{padding:6px 11px;font-size:11.5px;border-radius:8px}
+
+.cycle-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(12px);border-radius:20px;padding:24px;
+}
+.cycle-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.cycle-top strong{font-size:15px}
+.pill{font-size:10px;font-weight:800;border-radius:99px;padding:4px 10px;background:var(--lime);color:var(--forest-deep);letter-spacing:.04em}
+.cycle-row{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#cde0d7}
+.cycle-row b{color:#fff;font-weight:700}
+
+/* Sections & Product Grid */
+.section{max-width:1180px;margin:0 auto;padding:48px 24px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:22px;flex-wrap:wrap;gap:14px}
+.section-head h2{font-size:27px;letter-spacing:-.04em;font-weight:800;color:var(--forest)}
+.section-head p{color:var(--muted);margin-top:4px;font-size:13.5px}
+.text-link{color:var(--forest);font-weight:800;background:none;font-size:13px}
+.text-link:hover{text-decoration:underline}
+
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.cat-pill{background:#fff;border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:99px;font-size:12px;font-weight:600}
+.cat-pill.active{background:var(--forest);color:#fff;border-color:var(--forest)}
+.search-input{background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:10px;font-size:13px;width:240px;margin-left:auto}
+
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;transition:.22s ease;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.product-art{
+  height:155px;background:linear-gradient(145deg,#e8f2ec,#f7f5eb);
+  display:grid;place-items:center;font-size:54px;position:relative;
+}
+.product-art small{
+  position:absolute;bottom:10px;left:12px;background:rgba(255,255,255,.94);
+  padding:4px 9px;border-radius:7px;font-size:10px;color:#3d5247;font-weight:700;
+}
+.product-body{padding:15px;display:flex;flex-direction:column;flex:1;justify-content:space-between}
+.product-meta{display:flex;justify-content:space-between;align-items:center;color:#74857c;font-size:10px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.product h3{font-size:15px;margin:8px 0 4px;font-weight:700;letter-spacing:-.02em}
+.product p{color:var(--muted);font-size:12px;line-height:1.45;margin-bottom:12px}
+.price{font-size:17.5px;font-weight:800;color:var(--forest);margin-bottom:10px;letter-spacing:-.02em}
+.price small{font-size:11px;color:var(--muted);font-weight:500}
+.add-btn{width:100%;padding:10px;background:var(--forest);color:#fff;border-radius:10px;font-size:12px;font-weight:700}
+.add-btn:hover{background:var(--forest2)}
+.qty-inline{display:flex;align-items:center;justify-content:space-between;background:var(--mint);border-radius:10px;padding:4px}
+.qty-inline button{width:28px;height:28px;border-radius:7px;background:#fff;color:var(--forest);font-weight:800;font-size:14px}
+.qty-inline span{font-weight:800;color:var(--forest);font-size:12.5px}
+
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.benefit{background:#fff;border:1px solid var(--line);padding:22px;border-radius:16px}
+.benefit .ico{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-size:19px;margin-bottom:12px}
+.benefit h3{font-size:15.5px;margin-bottom:6px}
+.benefit p{color:var(--muted);font-size:12.5px}
+
+/* Slide-Over Cart Drawer & Print Modal */
+.drawer-backdrop,.modal-backdrop{position:fixed;inset:0;background:rgba(11,40,32,.48);backdrop-filter:blur(4px);z-index:200;display:none;justify-content:flex-end}
+.modal-backdrop{justify-content:center;align-items:center;padding:20px}
+.drawer-backdrop.open,.modal-backdrop.open{display:flex}
+.drawer{width:100%;max-width:450px;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:var(--shadow-lg)}
+.modal-box{width:100%;max-width:620px;background:#fff;border-radius:18px;padding:24px;box-shadow:var(--shadow-lg);max-height:90vh;overflow-y:auto}
+.drawer-head{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.drawer-head h3{font-size:17px;font-weight:800;color:var(--forest)}
+.drawer-body{flex:1;overflow-y:auto;padding:18px 22px}
+.drawer-foot{padding:16px 22px;border-top:1px solid var(--line);background:var(--paper)}
+.progress-track{background:#e2e8e4;height:7px;border-radius:99px;overflow:hidden;margin-top:7px}
+.progress-fill{background:linear-gradient(90deg,#1a5342,#2ca57d);height:100%;transition:width .3s ease}
+
+/* ================= ERP / SUPPLIER WORKSPACE ================= */
+.app{min-height:calc(100vh - 42px);display:grid;grid-template-columns:250px 1fr;background:#f3f5f3}
+.sidebar{background:var(--forest-deep);color:#d0e0d8;padding:22px 14px;display:flex;flex-direction:column}
+.side-brand{padding:0 12px 18px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:12px}
+.side-brand strong{display:block;color:#fff;font-size:15.5px;font-weight:800;letter-spacing:-.03em}
+.side-brand span{font-size:10.5px;color:#87a698}
+.side-label{font-size:9px;color:#6e8f80;text-transform:uppercase;letter-spacing:.14em;font-weight:800;padding:10px 12px 5px}
+.side-nav{display:flex;flex-direction:column;gap:2px}
+.side-nav button{
+  display:flex;width:100%;text-align:left;gap:10px;align-items:center;
+  background:transparent;color:#a5bbb0;padding:9px 12px;border-radius:9px;font-size:12px;font-weight:600;
+}
+.side-nav button span{width:17px;text-align:center;font-size:13.5px;opacity:.85}
+.side-nav button:hover{background:rgba(255,255,255,.07);color:#fff}
+.side-nav button.active{background:var(--forest2);color:var(--lime);font-weight:700}
+.side-bottom{margin-top:auto;padding:12px;border:1px solid rgba(255,255,255,.1);border-radius:11px;font-size:10.5px;color:#9bb3a7;background:rgba(0,0,0,.15)}
+
+.main{padding:26px 32px;min-width:0}
+.main-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;flex-wrap:wrap;gap:12px}
+.main-head h1{font-size:25px;letter-spacing:-.04em;font-weight:800;color:var(--ink)}
+.main-head p{margin-top:2px;color:var(--muted);font-size:12.5px}
+.head-right{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.select-ui, .input-ui{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px;color:var(--ink);font-size:12.5px;
+}
+.input-ui{width:100%}
+.input-ui:focus,.select-ui:focus{outline:none;border-color:var(--forest)}
+
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.metric{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px 18px;box-shadow:var(--shadow-sm)}
+.metric-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.metric-icon{width:28px;height:28px;border-radius:8px;background:var(--mint);display:grid;place-items:center;color:var(--forest);font-size:13px}
+.metric strong{display:block;font-size:22px;letter-spacing:-.04em;margin:8px 0 2px;font-weight:800;color:var(--ink)}
+.metric small{color:#7c8a82;font-size:11px}
+.positive{color:#1d7a53!important}
+.warn-text{color:#b4690e!important}
+.danger-text{color:#c9564a!important}
+
+.panel-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-bottom:16px}
+.panel-grid-eq{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0;box-shadow:var(--shadow-sm);margin-bottom:16px}
+.panel-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px}
+.panel-title h3{font-size:15px;font-weight:800;letter-spacing:-.02em}
+.panel-title small{color:var(--muted);font-size:11px}
+
+.activity{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid #f0f3ef}
+.activity:last-child{border:0}
+.activity-dot{width:8px;height:8px;background:#2e8b67;border-radius:50%;margin-top:6px;flex-shrink:0}
+.activity b{font-size:12.5px;display:block;color:var(--ink)}
+.activity small{font-size:11px;color:var(--muted)}
+
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap}
+th{text-align:left;color:#7b8a82;font-size:10px;text-transform:uppercase;letter-spacing:.07em;font-weight:800;padding:10px;border-bottom:1px solid var(--line);background:#fafbf9}
+td{padding:11px 10px;border-bottom:1px solid #f0f3ef;font-size:12px}
+tr:last-child td{border-bottom:0}
+.status{display:inline-block;border-radius:99px;padding:3px 9px;font-size:10px;font-weight:800;background:#e4f5eb;color:#1d6f49;letter-spacing:.02em}
+.status.wait{background:#fef3dc;color:#9b6416}
+.status.info{background:#e7effa;color:#346094}
+.status.bad{background:#fceae8;color:#a83f35}
+
+.note-box{background:#eff6f1;border:1px solid #d7e9dd;border-radius:12px;padding:13px 15px;font-size:12px;color:#355744;margin-bottom:16px}
+.note-box b{color:var(--forest)}
+
+.supplier-hero{
+  background:linear-gradient(120deg,#10392d,#21654e);color:#fff;
+  border-radius:18px;padding:24px 26px;margin-bottom:18px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+}
+.supplier-hero h2{font-size:23px;letter-spacing:-.04em;margin:5px 0}
+.supplier-hero p{color:#cfe4da;font-size:12px}
+.supplier-badge{background:rgba(255,255,255,.12);padding:12px 16px;border-radius:12px;font-size:11.5px}
+
+.form-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.field label{display:block;font-size:10.5px;font-weight:700;color:var(--muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.inline-num{width:84px;padding:5px 7px;border:1px solid var(--line);border-radius:7px;font-size:12px;font-weight:700;text-align:right}
+.inline-pct{width:58px;padding:5px 7px;border:1px solid var(--line);border-radius:7px;font-size:12px;font-weight:700;text-align:center;color:var(--forest)}
+
+/* Print slip styling */
+.slip-doc{border:1px dashed #94a3b8;border-radius:12px;padding:20px;background:#fff;font-size:12.5px}
+.slip-doc h4{font-size:16px;color:var(--forest);margin-bottom:4px}
+
+.footer{padding:22px 4%;background:var(--forest-deep);color:#b0c8bc;font-size:11.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.toast{
+  position:fixed;bottom:24px;right:24px;background:var(--forest-deep);color:#fff;
+  padding:13px 18px;border-radius:12px;box-shadow:var(--shadow-lg);font-size:12.5px;font-weight:600;
+  border-left:4px solid var(--lime);z-index:300;
+}
+
+@media print {
+  .topline,.mart-header,.sidebar,.main-head,.footer,.no-print{display:none!important}
+  .modal-backdrop{position:static;background:none;display:block!important;padding:0}
+  .modal-box{box-shadow:none;max-width:100%;padding:0}
+}
+@media(max-width:1024px){
+  .hero-inner,.panel-grid,.panel-grid-eq{grid-template-columns:1fr}
+  .product-grid,.metric-grid{grid-template-columns:repeat(2,1fr)}
+  .app{grid-template-columns:220px minmax(0,1fr)}
+  .sidebar{padding:16px 8px}
+  .main{padding:20px 16px}
+}
+@media(max-width:640px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .side-brand,.side-label,.side-bottom{display:none}
+  .side-nav{display:grid;grid-template-columns:1fr 1fr}
+  .product-grid,.metric-grid,.benefits,.form-grid-2,.form-grid-3{grid-template-columns:1fr}
+  .topline{padding:0 8px}
+  .topline-left{display:none}
+  .top-actions{width:100%;overflow-x:auto}
+  .top-actions button{white-space:nowrap;flex-shrink:0}
+  .mart-header{height:auto;flex-wrap:wrap;gap:8px;padding:10px 14px;position:static}
+  .nav{width:100%;overflow-x:auto}
+  .nav button{white-space:nowrap;flex-shrink:0}
+  .nav button.cart-pill{order:-1}
+  .cycle-row{gap:12px}.cycle-row b{text-align:right}
+  .main{padding:18px 14px}
+}
+.view-label{opacity:.7;font-weight:600;white-space:nowrap;margin-right:4px}
+.top-actions button,.nav button,.brand-sub{white-space:nowrap}
+.brand{flex-shrink:0}
+@media(max-width:1100px){.topline-left{display:none}.top-actions{width:100%;overflow-x:auto}.top-actions>:first-child{margin-left:auto}.top-actions>:last-child{margin-right:auto}}
+@media(max-width:900px){.brand-sub{display:none}.nav{min-width:0;overflow-x:auto}.nav button{padding:8px 9px}}
+.menu-toggle{display:none;width:100%;background:var(--forest2);color:var(--lime);padding:11px;border-radius:9px;font-weight:700}
+@media(max-width:640px){
+  .topline{height:auto;padding:6px 8px;position:static}
+  .top-actions{flex-wrap:wrap;justify-content:center;overflow:visible}
+  .top-actions>:first-child{margin:0;width:100%;text-align:center}
+  .top-actions>:last-child{margin:0}
+  .nav{flex-wrap:wrap;overflow:visible}
+  .nav button.cart-pill{order:0;margin-left:auto}
+  .app{align-content:start;min-height:0}
+  .menu-toggle{display:block}
+  .sidebar:not(.open) .side-nav{display:none}
+  .table-wrap{overflow:visible}
+  .table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap td{display:block;width:100%;white-space:normal}
+  .table-wrap thead{display:none}
+  .table-wrap tr{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 12px}
+  .table-wrap td{padding:6px 0}
+  .table-wrap td::before{content:attr(data-label);display:block;width:100%;color:var(--muted);font-size:10.5px;font-weight:700}
+  .table-wrap td[style]{flex-wrap:wrap}
+  input,select,textarea,.input-ui,.select-ui,.search-input,.inline-num,.inline-pct{font-size:16px!important}
+  .toast{left:12px;right:12px;bottom:12px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+const round500 = n => Math.ceil(n / 500) * 500;
+const fmt = n => 'Rp' + Math.round(n || 0).toLocaleString('id-ID');
+const nowStr = () => new Date().toLocaleTimeString('id-ID', { hour:'2-digit', minute:'2-digit' }) + ' WIB';
+
+// ================= INITIAL ENTERPRISE STATE =================
+const INITIAL_STATE = {
+  config: {
+    pilotArea: "Kelurahan Bambu Apus, Jakarta Timur",
+    validKelurahan: ["bambu apus"],
+    freeDeliveryThreshold: 150000,
+    standardDeliveryFee: 15000,
+    waAdmin: "6281200009999",
+    pickupPoints: [
+      { id: "RW02", label: "Titik Kumpul RW 02 (Posyandu Melati — Ibu Sari)", kader: "Ibu Sari (Kader RW 02)" },
+      { id: "RW03", label: "Titik Kumpul RW 03 (Balai Warga — Pak Budi)", kader: "Pak Budi (Kader RW 03)" },
+      { id: "RW04", label: "Titik Kumpul RW 04 (Masjid Al-Ikhlas — Ibu Tini)", kader: "Ibu Tini (Kader RW 04)" }
+    ],
+    bankInfo: {
+      bankName: "Bank Mandiri (Rekening Resmi KOMETA · Demo)",
+      accountNumber: "123-00-0987654-3",
+      accountHolder: "Koperasi KOMETA Ekosistem Agromaritim"
+    },
+    cycle: {
+      code: "CYC-2026-W52",
+      period: "23–27 Desember 2026",
+      cutoff: "Jumat, 18:00 WIB",
+      delivery: "Minggu, 27 Desember (07:00–12:00 WIB)",
+      status: "OPEN"
+    }
+  },
+  accounts: [
+    { id: 'W1', role: 'warga', login: '081380012211', pass: 'demo123', status: 'Aktif', name: 'Ibu Ratna Sari', demo: true, profile: { name: 'Ibu Ratna Sari', phone: '0813-8001-2211', address: 'Jl. Bambu Apus Raya No. 14, Kel. Bambu Apus', rtRw: 'RT 03 / RW 02', isMember: true, shuPoints: 420, storeCredit: 15000 } },
+    { id: 'M1', role: 'mitra', login: 'finance@dapurnusantara.co.id', pass: 'demo123', status: 'Aktif', name: 'PT Dapur Nusantara Catering', ref: 'B2B-01', demo: true },
+    { id: 'S1', role: 'supplier', login: '081200001103', pass: 'demo123', status: 'Aktif', name: 'Koperasi Sapi Segar Nusantara', ref: 'SUP-03', demo: true }
+  ],
+  activeWarga: 'W1',
+  customerProfile: {
+    name: "Ibu Ratna Sari",
+    phone: "0813-8001-2211",
+    address: "Jl. Bambu Apus Raya No. 14, Kel. Bambu Apus",
+    rtRw: "RT 03 / RW 02",
+    isMember: true,
+    shuPoints: 420,
+    storeCredit: 15000
+  },
+  b2bAccounts: [
+    {
+      id: "B2B-01",
+      name: "PT Dapur Nusantara Catering",
+      type: "Perusahaan (PT)",
+      pic: "Bapak Andi Pratama (Maker)",
+      approver: "Ibu Rina Wijaya (Finance Mgr / Checker)",
+      phone: "0811-8899-2211",
+      address: "Kawasan Industri Pulogadung / Hub Bambu Apus",
+      totalBalance: 25000000,
+      lockedDeposit: 10000000,
+      discountPct: 15,
+      moqStep: 25,
+      status: "Active"
+    },
+    {
+      id: "B2B-02",
+      name: "Koperasi Karyawan Sejahtera Bersama",
+      type: "Koperasi Mitra",
+      pic: "Ibu Nike Sartika (Maker)",
+      approver: "Bapak Togar P. (Bendahara / Checker)",
+      phone: "0812-7766-5544",
+      address: "Jl. Raya Cipayung No. 88, Jakarta Timur",
+      totalBalance: 12500000,
+      lockedDeposit: 10000000,
+      discountPct: 15,
+      moqStep: 25,
+      status: "Active"
+    }
+  ],
+  standingOrders: [
+    { id: "STD-01", b2bId: "B2B-01", schedule: "Setiap Senin & Kamis", productId: "PRD-01", productName: "Beras Pandan Wangi", qty: 50, unit: "5 kg", active: true },
+    { id: "STD-02", b2bId: "B2B-01", schedule: "Setiap Rabu", productId: "PRD-02", productName: "Telur Ayam Negeri", qty: 25, unit: "1 kg", active: true }
+  ],
+  b2bPendingApprovals: [
+    {
+      id: "REQ-B2B-001",
+      b2bId: "B2B-01",
+      b2bName: "PT Dapur Nusantara Catering",
+      maker: "Bapak Andi Pratama (Maker)",
+      createdAt: "Hari ini 08:40 WIB",
+      items: [{ productId: "PRD-01", name: "Beras Pandan Wangi", qty: 50, price: 78500, cost: 64000, unit: "5 kg" }],
+      totalQty: 50,
+      tierDiscountPct: 15,
+      publishSubtotal: 3925000,
+      discountAmount: 588750,
+      netTotal: 3336250,
+      notes: "Kirim ke dapur catering jam 06:00 WIB",
+      status: "Pending Approval"
+    }
+  ],
+  capitalMembers: [
+    { id: "INV-01", name: "H. Hendrawan (Pemilik Modal Utama)", capital: 50000000, sharePct: 50, joined: "Jan 2026" },
+    { id: "INV-02", name: "Ibu Kartika Sari (Anggota Modal)", capital: 30000000, sharePct: 30, joined: "Feb 2026" },
+    { id: "INV-03", name: "Bapak Suryo Agung (Anggota Modal)", capital: 20000000, sharePct: 20, joined: "Mar 2026" }
+  ],
+  investorComments: [
+    { id: "CMT-01", author: "H. Hendrawan (Pemilik Modal)", time: "26 Dec 19:20", text: "Mantap gas terus! Arus kas dari deposit B2B bikin modal aman banget 🔥" },
+    { id: "CMT-02", author: "Ibu Kartika Sari (Anggota Modal)", time: "26 Dec 20:05", text: "Keren transparan begini, kelihatan jelas uangnya lari ke petani dan biaya hub 👍" }
+  ],
+  suppliers: [
+    { id: "SUP-01", name: "Gapoktan Tani Makmur", location: "Cianjur, Jawa Barat", contact: "0812-0000-1101", bank: "BRI 0012-01-009821-50-1", categories: "Beras, jagung", acceptance: 98, active: true },
+    { id: "SUP-02", name: "Peternakan Ayam Petelur Bogor", location: "Bogor, Jawa Barat", contact: "0812-0000-1102", bank: "BCA 451-098-2211", categories: "Telur, ayam", acceptance: 96, active: true },
+    { id: "SUP-03", name: "Koperasi Sapi Segar Nusantara", location: "Depok, Jawa Barat", contact: "0812-0000-1103", bank: "Mandiri 157-00-1122334-0", categories: "Daging sapi", acceptance: 99, active: true },
+    { id: "SUP-04", name: "Kelompok Tani Sayur Lembang", location: "Lembang, Bandung Barat", contact: "0812-0000-1104", bank: "BNI 0881-2233-44", categories: "Sayuran segar", acceptance: 97, active: true },
+    { id: "SUP-05", name: "Sentra Hortikultura Brebes", location: "Brebes, Jawa Tengah", contact: "0812-0000-1105", bank: "BRI 0045-01-002211-30-9", categories: "Bumbu dapur", acceptance: 95, active: true }
+  ],
+  products: [
+    { id: "PRD-01", name: "Beras Pandan Wangi", cat: "Bahan pokok", origin: "Gapoktan Tani Makmur", supplierId: "SUP-01", proposedCost: 64000, lockedCost: 64000, kometaMarginPct: 22, price: 78500, unit: "5 kg", quota: 40, hubStock: 3, lockStatus: "Locked", emoji: "🌾", active: true, desc: "Beras pulen panen baru tanpa pemutih langsung dari penggilingan petani Cianjur." },
+    { id: "PRD-02", name: "Telur Ayam Negeri", cat: "Protein", origin: "Peternakan Bogor", supplierId: "SUP-02", proposedCost: 26000, lockedCost: 25500, kometaMarginPct: 20, price: 31000, unit: "1 kg", quota: 60, hubStock: 5, lockStatus: "Pending Lock", emoji: "🥚", active: true, desc: "Telur segar harian dari peternakan mitra KOMETA di Bogor." },
+    { id: "PRD-03", name: "Ayam Broiler Utuh", cat: "Protein", origin: "Peternakan Bogor", supplierId: "SUP-02", proposedCost: 34000, lockedCost: 34000, kometaMarginPct: 23, price: 42000, unit: "1 ekor", quota: 35, hubStock: 2, lockStatus: "Locked", emoji: "🍗", active: true, desc: "Ayam segar potong pagi, diproses higienis dan dikemas dingin." },
+    { id: "PRD-04", name: "Daging Sapi Has Dalam", cat: "Protein", origin: "Koperasi Sapi Segar", supplierId: "SUP-03", proposedCost: 125000, lockedCost: 122000, kometaMarginPct: 19, price: 145500, unit: "1 kg", quota: 20, hubStock: 1, lockStatus: "Pending Lock", emoji: "🥩", active: true, desc: "Potongan pilihan lokal segar tanpa lemak berlebih untuk menu keluarga." },
+    { id: "PRD-05", name: "Wortel Lembang Manis", cat: "Sayuran", origin: "Kelompok Tani Lembang", supplierId: "SUP-04", proposedCost: 11500, lockedCost: 11500, kometaMarginPct: 35, price: 16000, unit: "1 kg", quota: 40, hubStock: 4, lockStatus: "Locked", emoji: "🥕", active: true, desc: "Wortel manis renyah panen segar dataran tinggi." },
+    { id: "PRD-06", name: "Bayam Hijau Segar", cat: "Sayuran", origin: "Kelompok Tani Lembang", supplierId: "SUP-04", proposedCost: 4000, lockedCost: 4000, kometaMarginPct: 50, price: 6000, unit: "1 ikat", quota: 50, hubStock: 6, lockStatus: "Locked", emoji: "🥬", active: true, desc: "Sayuran hijau muda segar untuk sayur bening keluarga." },
+    { id: "PRD-07", name: "Jagung Pipil Manis", cat: "Bahan pokok", origin: "Gapoktan Tani Makmur", supplierId: "SUP-01", proposedCost: 10000, lockedCost: 10000, kometaMarginPct: 35, price: 13500, unit: "500 gram", quota: 30, hubStock: 4, lockStatus: "Locked", emoji: "🌽", active: true, desc: "Jagung manis pipil siap olah untuk sup, bakwan, atau tumisan." },
+    { id: "PRD-08", name: "Bawang Merah Brebes", cat: "Bumbu", origin: "Sentra Brebes", supplierId: "SUP-05", proposedCost: 19500, lockedCost: 18500, kometaMarginPct: 28, price: 24000, unit: "500 gram", quota: 50, hubStock: 3, lockStatus: "Pending Lock", emoji: "🧅", active: true, desc: "Bawang merah kering rogol harum khas Brebes." }
+  ],
+  packages: [
+    { id: "PKG-01", name: "Paket Sayur Harian", ico: "🥬", desc: "Bayam, wortel, dan jagung pipil segar untuk 4–5 hari.", price: 35500, items: [{ productId: "PRD-05", qty: 1 }, { productId: "PRD-06", qty: 1 }, { productId: "PRD-07", qty: 1 }] },
+    { id: "PKG-02", name: "Paket Pokok Keluarga", ico: "🍚", desc: "Beras Pandan Wangi 5 kg, Telur Ayam 1 kg, dan Ayam Utuh (Gratis Ongkir).", price: 151500, items: [{ productId: "PRD-01", qty: 1 }, { productId: "PRD-02", qty: 1 }, { productId: "PRD-03", qty: 1 }] },
+    { id: "PKG-03", name: "Paket Protein & Bumbu", ico: "🥩", desc: "Daging Sapi 1 kg dan Bawang Merah Brebes untuk menu spesial.", price: 169500, items: [{ productId: "PRD-04", qty: 1 }, { productId: "PRD-08", qty: 1 }] }
+  ],
+  orders: [
+    {
+      id: "KM-052-001", channel: "Pre-Order", customer: "Ibu Ratna Sari", phone: "0813-8001-2211",
+      address: "Jl. Bambu Apus Raya No. 14, Kel. Bambu Apus", rw: "RW 02", rtRw: "RT 03 / RW 02",
+      deliveryMode: "Antar ke Rumah", createdAt: "23 Dec 09:15",
+      items: [
+        { productId: "PRD-01", name: "Beras Pandan Wangi", qty: 1, price: 78500, cost: 64000, unit: "5 kg" },
+        { productId: "PRD-02", name: "Telur Ayam Negeri", qty: 2, price: 31000, cost: 25500, unit: "1 kg" },
+        { productId: "PRD-05", name: "Wortel Lembang Manis", qty: 1, price: 16000, cost: 11500, unit: "1 kg" }
+      ],
+      subtotal: 156500, deliveryFee: 0, creditUsed: 0, total: 156500,
+      payment: "Verified", proof: "transfer_ratna_001.jpg", verifiedBy: "Siti Rahma",
+      packing: "Packed", delivery: "Delivered", status: "Delivered",
+      history: ["Pesanan dibuat", "Diverifikasi oleh Siti Rahma", "Dikemas & diantar ke rumah"]
+    },
+    {
+      id: "KM-052-002", channel: "Pre-Order", customer: "Bapak Hendra Wijaya", phone: "0812-9002-3344",
+      address: "Titik Kumpul RW 03 (Balai Warga)", rw: "RW 03", rtRw: "RT 05 / RW 03",
+      deliveryMode: "Titik Kumpul RW", createdAt: "24 Dec 14:20",
+      items: [
+        { productId: "PRD-04", name: "Daging Sapi Has Dalam", qty: 1, price: 145500, cost: 122000, unit: "1 kg" },
+        { productId: "PRD-08", name: "Bawang Merah Brebes", qty: 1, price: 24000, cost: 18500, unit: "500 gram" }
+      ],
+      subtotal: 169500, deliveryFee: 0, creditUsed: 0, total: 169500,
+      payment: "Verified", proof: "transfer_hendra_002.jpg", verifiedBy: "Siti Rahma",
+      packing: "Pending", delivery: "Scheduled", status: "Processing",
+      history: ["Pesanan dibuat (Titik Kumpul RW 03)", "Diverifikasi oleh Siti Rahma"]
+    },
+    {
+      id: "KM-052-003", channel: "Pre-Order", customer: "Ibu Dewi Lestari", phone: "0857-7003-4455",
+      address: "Komplek Cipayung Asri B2, Kel. Bambu Apus", rw: "RW 04", rtRw: "RT 01 / RW 04",
+      deliveryMode: "Antar ke Rumah", createdAt: "25 Dec 10:05",
+      items: [
+        { productId: "PRD-03", name: "Ayam Broiler Utuh", qty: 1, price: 42000, cost: 34000, unit: "1 ekor" },
+        { productId: "PRD-06", name: "Bayam Hijau Segar", qty: 2, price: 6000, cost: 4000, unit: "1 ikat" }
+      ],
+      subtotal: 54000, deliveryFee: 15000, creditUsed: 0, total: 69000,
+      payment: "Pending", proof: "struk_dewi_003.jpg", verifiedBy: null,
+      packing: "Pending", delivery: "Pending", status: "Awaiting",
+      history: ["Pesanan dibuat", "Bukti transfer diunggah — menunggu verifikasi Finance"]
+    }
+  ],
+  purchaseOrders: [
+    { id: "PO-052-001", cycle: "CYC-2026-W52", supplierId: "SUP-01", supplierName: "Gapoktan Tani Makmur", productId: "PRD-01", productName: "Beras Pandan Wangi", qty: 2, acceptedQty: 2, rejectedQty: 0, unit: "5 kg", lockedUnitPrice: 64000, deliveryDate: "27 Dec 2026", notes: "Karung 5kg rapi, kadar air <14%", supplierStatus: "Shipped", hubStatus: "Received", payoutStatus: "Paid" },
+    { id: "PO-052-002", cycle: "CYC-2026-W52", supplierId: "SUP-02", supplierName: "Peternakan Ayam Petelur Bogor", productId: "PRD-02", productName: "Telur Ayam Negeri", qty: 4, acceptedQty: 4, rejectedQty: 0, unit: "1 kg", lockedUnitPrice: 25500, deliveryDate: "27 Dec 2026", notes: "Tray karton, cek cangkang utuh", supplierStatus: "Shipped", hubStatus: "Received", payoutStatus: "Paid" },
+    { id: "PO-052-003", cycle: "CYC-2026-W52", supplierId: "SUP-03", supplierName: "Koperasi Sapi Segar Nusantara", productId: "PRD-04", productName: "Daging Sapi Has Dalam", qty: 2, acceptedQty: 0, rejectedQty: 0, unit: "1 kg", lockedUnitPrice: 122000, deliveryDate: "27 Dec 2026", notes: "Vacuum pack dingin 2-4°C", supplierStatus: "Awaiting", hubStatus: "Ordered", payoutStatus: "Unpaid" }
+  ],
+  complaints: [
+    { id: "CMP-01", orderId: "KM-052-001", customer: "Ibu Ratna Sari", issue: "2 butir telur retak saat pengantaran", amount: 5000, status: "Open", resolution: "-" }
+  ],
+  expenses: [
+    { id: "EXP-01", date: "26 Dec", group: "Operasional Hub", category: "Kurir & BBM", desc: "Operasional kurir lokal Bambu Apus", amount: 20000 },
+    { id: "EXP-02", date: "26 Dec", group: "Operasional Hub", category: "Kemasan & Es Gel", desc: "Plastik food-grade, label, & es gel", amount: 15000 },
+    { id: "EXP-03", date: "26 Dec", group: "Overhead & Tetap", category: "Gaji Karyawan", desc: "Alokasi mingguan gaji staf Hub & Admin", amount: 100000 },
+    { id: "EXP-04", date: "26 Dec", group: "Overhead & Tetap", category: "Listrik & Air", desc: "Alokasi listrik chiller & air Hub Bambu Apus", amount: 25000 },
+    { id: "EXP-05", date: "26 Dec", group: "Biaya Tak Terduga", category: "Tak Terduga", desc: "Tambal ban motor kurir & plastik cadangan", amount: 15000 }
+  ],
+  // Double-Entry Ledger (Auto-generated)
+  ledger: [
+    { time: "23 Dec 11:05", ref: "KM-052-001", desc: "Penerimaan kas order KM-052-001", debitAcc: "Kas Bank", creditAcc: "Pendapatan Penjualan", amount: 156500 },
+    { time: "24 Dec 15:10", ref: "KM-052-002", desc: "Penerimaan kas (Diterima di Muka)", debitAcc: "Kas Bank", creditAcc: "Pendapatan Diterima di Muka", amount: 169500 },
+    { time: "26 Dec 08:00", ref: "PO-052-001", desc: "Pencairan PO ke Gapoktan Tani Makmur", debitAcc: "Utang Usaha (Supplier)", creditAcc: "Kas Bank", amount: 128000 },
+    { time: "26 Dec 08:15", ref: "PO-052-002", desc: "Pencairan PO ke Peternakan Bogor", debitAcc: "Utang Usaha (Supplier)", creditAcc: "Kas Bank", amount: 102000 },
+    { time: "26 Dec 09:00", ref: "EXP-01", desc: "Biaya operasional kurir & kemasan", debitAcc: "Beban Operasional", creditAcc: "Kas Bank", amount: 35000 }
+  ],
+  // Immutable Audit Trail
+  auditLogs: [
+    { time: "26 Dec 08:00", actor: "Raka Pratama (Super Admin)", action: "LOCK_PRICE", detail: "Beras Pandan Wangi dikunci di Rp64.000 (+22%) → Publish Rp78.500" },
+    { time: "26 Dec 08:15", actor: "Siti Rahma (Finance)", action: "SUPPLIER_PAYOUT", detail: "Pencairan PO-052-002 sebesar Rp102.000 ke Peternakan Bogor" }
+  ],
+  roles: [
+    { role: "Super Admin", name: "Raka Pratama", perms: ["overview","b2b","pricing","procurement","walkin","orders","payments","warehouse","delivery","complaints","expenses","finance","audit"] },
+    { role: "Procurement", name: "Fajar Nugroho", perms: ["overview","pricing","procurement","warehouse"] },
+    { role: "Finance", name: "Siti Rahma", perms: ["overview","b2b","orders","payments","complaints","expenses","finance","audit"] },
+    { role: "Warehouse", name: "Budi Santoso", perms: ["overview","warehouse","delivery","walkin"] },
+    { role: "Delivery", name: "Agus Setiawan", perms: ["overview","delivery"] }
+  ]
+};
+
+// ================= ENTERPRISE STORE =================
+const KEY = 'kometa_super_v8_1_final';
+class Store {
+  constructor() { this.s = this._load(); }
+  _load() { try { const x = localStorage.getItem(KEY); if (x) { const d = JSON.parse(x); d.config.cycle = structuredClone(INITIAL_STATE.config.cycle); d.accounts ||= structuredClone(INITIAL_STATE.accounts); d.activeWarga ||= 'W1'; return d; } } catch(e){} return structuredClone(INITIAL_STATE); }
+  _save() { try { localStorage.setItem(KEY, JSON.stringify(this.s)); } catch(e){} }
+  reset() { this.s = structuredClone(INITIAL_STATE); this._save(); }
+  get() { return this.s; }
+
+  logAudit(actor, action, detail) {
+    this.s.auditLogs.unshift({ time: nowStr(), actor, action, detail });
+  }
+  addJournal(ref, desc, debitAcc, creditAcc, amount) {
+    if (amount <= 0) return;
+    this.s.ledger.unshift({ time: nowStr(), ref, desc, debitAcc, creditAcc, amount: Number(amount) });
+  }
+
+  supplierSubmitQuote(prodId, proposedCost, quota) {
+    const p = this.s.products.find(x => x.id === prodId);
+    if (!p) return;
+    p.proposedCost = Number(proposedCost);
+    p.quota = Number(quota);
+    p.lockStatus = "Pending Lock";
+    this.logAudit(p.origin, "SUPPLIER_QUOTE", `Ajukan harga ${p.name}: ${fmt(proposedCost)} (kuota ${quota})`);
+    this._save();
+  }
+
+  lockAndPublishPrice(prodId, lockedCost, marginPct, actor) {
+    const p = this.s.products.find(x => x.id === prodId);
+    if (!p) return;
+    p.lockedCost = Number(lockedCost);
+    p.proposedCost = Number(lockedCost);
+    p.kometaMarginPct = Number(marginPct);
+    p.price = round500(p.lockedCost * (1 + p.kometaMarginPct / 100));
+    p.lockStatus = "Locked";
+    this.logAudit(actor, "LOCK_PRICE", `${p.name} dikunci ${fmt(p.lockedCost)} (+${marginPct}%) → Mart ${fmt(p.price)}`);
+    this._save();
+    return p;
+  }
+
+  createFullPO({ productId, qty, deliveryDate, notes }, actor) {
+    const p = this.s.products.find(x => x.id === productId);
+    if (!p) throw new Error('Produk tidak ditemukan.');
+    if (p.lockStatus !== 'Locked') throw new Error(`Harga ${p.name} belum Locked! Ikat harga dulu di Pricing & Price Lock.`);
+    const num = String(this.s.purchaseOrders.length + 1).padStart(3, '0');
+    const po = {
+      id: `PO-052-${num}`, cycle: this.s.config.cycle.code,
+      supplierId: p.supplierId, supplierName: p.origin, productId: p.id, productName: p.name,
+      qty: Number(qty), acceptedQty: 0, rejectedQty: 0, unit: p.unit, lockedUnitPrice: p.lockedCost,
+      deliveryDate: deliveryDate || "27 Dec 2026", notes: notes || "Standar kualitas KOMETA Hub",
+      supplierStatus: "Awaiting", hubStatus: "Ordered", payoutStatus: "Unpaid"
+    };
+    this.s.purchaseOrders.unshift(po);
+    this.logAudit(actor, "ISSUE_PO", `${po.id}: ${po.qty} ${po.unit} ${po.productName} @ ${fmt(po.lockedUnitPrice)}`);
+    this._save();
+    return po;
+  }
+
+  // QC & Receiving with Automatic Debit Note if Rejected > 0
+  receiveWithQC(poId, acceptedQty, rejectedQty, actor) {
+    const po = this.s.purchaseOrders.find(x => x.id === poId);
+    if (!po) return;
+    const a = Number(acceptedQty), r = Number(rejectedQty);
+    if (!(a >= 0 && r >= 0 && a + r > 0 && a + r <= po.qty)) throw new Error(`Lolos + reject harus 1 sampai ${po.qty}.`);
+    po.acceptedQty = Number(acceptedQty);
+    po.rejectedQty = Number(rejectedQty);
+    po.hubStatus = 'Received';
+    po.supplierStatus = 'Shipped';
+    const prod = this.s.products.find(p => p.id === po.productId);
+    if (prod) prod.hubStock += po.acceptedQty;
+    const billVal = po.acceptedQty * po.lockedUnitPrice;
+    this.addJournal(po.id, `Penerimaan barang QC (${po.acceptedQty} lolos, ${po.rejectedQty} reject)`, "Persediaan Hub", "Utang Usaha (Supplier)", billVal);
+    this.logAudit(actor, "QC_RECEIVE", `${po.id}: Lolos ${po.acceptedQty}, Reject ${po.rejectedQty} → Tagihan disesuaikan ${fmt(billVal)}`);
+    this._save();
+  }
+
+  paySupplierPO(poId, actor) {
+    const po = this.s.purchaseOrders.find(x => x.id === poId);
+    if (!po || po.payoutStatus === 'Paid') return;
+    const qtyToPay = po.hubStatus === 'Received' ? po.acceptedQty : po.qty;
+    const amount = qtyToPay * po.lockedUnitPrice;
+    po.payoutStatus = 'Paid';
+    this.addJournal(po.id, `Pencairan dana ke ${po.supplierName}`, "Utang Usaha (Supplier)", "Kas Bank", amount);
+    this.logAudit(actor, "SUPPLIER_PAYOUT", `Lunas ${po.id} sebesar ${fmt(amount)} ke ${po.supplierName}`);
+    this._save();
+  }
+
+  // Quick Walk-In POS Sale at Hub (Reduces waste)
+  processWalkInSale(productId, qty, payMethod, actor) {
+    const p = this.s.products.find(x => x.id === productId);
+    if (!p || p.hubStock < qty) throw new Error('Stok fisik di Hub tidak mencukupi.');
+    p.hubStock -= qty;
+    const subtotal = p.price * qty;
+    const num = String(this.s.orders.length + 1).padStart(3, '0');
+    const o = {
+      id: `POS-052-${num}`, channel: "Walk-In Hub", customer: `Walk-In (${payMethod})`, phone: "-",
+      address: "Hub Bambu Apus", rw: "Hub", rtRw: "Walk-In", deliveryMode: "Ambil Langsung",
+      createdAt: nowStr(),
+      items: [{ productId: p.id, name: p.name, qty, price: p.price, cost: p.lockedCost, unit: p.unit }],
+      subtotal, deliveryFee: 0, creditUsed: 0, total: subtotal,
+      payment: "Verified", proof: payMethod, verifiedBy: actor,
+      packing: "Packed", delivery: "Delivered", status: "Delivered",
+      history: [`Penjualan Walk-In Hub (${payMethod}) oleh ${actor}`]
+    };
+    this.s.orders.unshift(o);
+    this.addJournal(o.id, `Penjualan Walk-In Hub (${payMethod})`, "Kas Bank", "Pendapatan Penjualan", subtotal);
+    this.logAudit(actor, "WALKIN_POS", `${o.id}: ${qty}x ${p.name} = ${fmt(subtotal)}`);
+    this._save();
+    return o;
+  }
+
+  getActiveB2B(id) {
+    return this.s.b2bAccounts.find(x => x.id === id) || this.s.b2bAccounts[0];
+  }
+
+  topUpB2B(b2bId, amount, actor) {
+    const acc = this.s.b2bAccounts.find(x => x.id === b2bId);
+    if (!acc || Number(amount) <= 0) return;
+    acc.totalBalance += Number(amount);
+    this.addJournal(acc.id, `Top-Up Deposit B2B: ${acc.name}`, "Kas Bank", "Deposit Pelanggan B2B", Number(amount));
+    this.logAudit(actor, "B2B_TOPUP", `${acc.name} top-up ${fmt(amount)} → Saldo total ${fmt(acc.totalBalance)}`);
+    this._save();
+  }
+
+  updateB2BConfig(b2bId, lockedDeposit, discountPct, actor) {
+    const acc = this.s.b2bAccounts.find(x => x.id === b2bId);
+    if (!acc) return;
+    acc.lockedDeposit = Number(lockedDeposit);
+    acc.discountPct = Number(discountPct);
+    this.logAudit(actor, "B2B_CONFIG", `${acc.name}: Mengendap ${fmt(acc.lockedDeposit)}, Diskon ${acc.discountPct}%`);
+    this._save();
+  }
+
+  getB2BTierDiscount(acc, totalQty) {
+    if (totalQty >= 250) return Math.max(acc.discountPct, 20);
+    if (totalQty >= 100) return Math.max(acc.discountPct, 17);
+    return acc.discountPct; // default 15% for 25-75
+  }
+
+  // MARGIN GUARDRAIL: B2B price can NEVER drop below HPP + 5% safety margin
+  getSafeB2BUnitPrice(publishPrice, lockedCost, discountPct) {
+    const rawDiscounted = Math.round(publishPrice * (1 - discountPct / 100));
+    const floorPrice = Math.ceil((lockedCost * 1.05) / 100) * 100; // Min +5% above HPP
+    return {
+      finalPrice: Math.max(rawDiscounted, floorPrice),
+      guarded: rawDiscounted < floorPrice,
+      floorPrice
+    };
+  }
+
+  submitB2BForApproval({ b2bId, items, notes }) {
+    const acc = this.getActiveB2B(b2bId);
+    const totalQty = items.reduce((a, i) => a + i.qty, 0);
+    const tierDiscountPct = this.getB2BTierDiscount(acc, totalQty);
+    const publishSubtotal = items.reduce((a, i) => a + i.price * i.qty, 0);
+    const netTotal = items.reduce((a, i) => {
+      const safe = this.getSafeB2BUnitPrice(i.price, i.cost, tierDiscountPct);
+      return a + safe.finalPrice * i.qty;
+    }, 0);
+    const discountAmount = Math.max(0, publishSubtotal - netTotal);
+    const num = String(this.s.b2bPendingApprovals.length + 1).padStart(3, '0');
+    const req = {
+      id: `REQ-B2B-${num}`,
+      b2bId: acc.id,
+      b2bName: acc.name,
+      maker: acc.pic,
+      createdAt: nowStr(),
+      items: items.map(x => ({ ...x })),
+      totalQty,
+      tierDiscountPct,
+      publishSubtotal,
+      discountAmount,
+      netTotal,
+      notes: notes || "Pengiriman standar B2B",
+      status: "Pending Approval"
+    };
+    this.s.b2bPendingApprovals.unshift(req);
+    this.logAudit(acc.pic, "B2B_MAKER_SUBMIT", `${req.id} diajukan ke Checker (${totalQty} unit, diskon ${tierDiscountPct}%)`);
+    this._save();
+    return req;
+  }
+
+  approveB2BRequest(reqId) {
+    const req = this.s.b2bPendingApprovals.find(x => x.id === reqId);
+    if (!req || req.status !== 'Pending Approval') return;
+    const acc = this.getActiveB2B(req.b2bId);
+    const spendable = Math.max(0, acc.totalBalance - acc.lockedDeposit);
+    if (req.netTotal > spendable) {
+      throw new Error(`Saldo aktif tidak cukup! Saldo siap pakai: ${fmt(spendable)}. Silakan Top-Up Deposit dulu.`);
+    }
+    acc.totalBalance -= req.netTotal;
+    req.status = "Approved";
+    const num = String(this.s.orders.length + 1).padStart(3, '0');
+    const o = {
+      id: `B2B-052-${num}`,
+      channel: `B2B (${acc.type})`,
+      customer: acc.name,
+      phone: acc.phone,
+      address: acc.address,
+      rw: "B2B",
+      rtRw: acc.pic,
+      deliveryMode: "Armada B2B KOMETA",
+      createdAt: nowStr(),
+      items: req.items.map(x => ({ ...x, price: this.getSafeB2BUnitPrice(x.price, x.cost, req.tierDiscountPct).finalPrice })),
+      subtotal: req.netTotal,
+      deliveryFee: 0,
+      creditUsed: req.discountAmount,
+      total: req.netTotal,
+      payment: "Verified",
+      proof: `Auto-Debit Deposit (${req.id})`,
+      verifiedBy: acc.approver,
+      packing: "Pending",
+      delivery: "Scheduled",
+      status: "Processing",
+      history: [
+        `Diajukan oleh ${req.maker} (${req.totalQty} unit, Diskon Volume ${req.tierDiscountPct}%)`,
+        `Disetujui (Checker) oleh ${acc.approver} — Saldo terpotong ${fmt(req.netTotal)}`
+      ]
+    };
+    this.s.orders.unshift(o);
+    this.addJournal(o.id, `Belanja B2B ${acc.name} (Diskon ${req.tierDiscountPct}%)`, "Deposit Pelanggan B2B", "Pendapatan Penjualan B2B", req.netTotal);
+    this.logAudit(acc.approver, "B2B_CHECKER_APPROVE", `${req.id} → ${o.id} disetujui & auto-debit ${fmt(req.netTotal)}`);
+    this._save();
+    return o;
+  }
+
+  addInvestorComment(author, text) {
+    if (!text.trim()) return;
+    const num = String(this.s.investorComments.length + 1).padStart(2, '0');
+    this.s.investorComments.unshift({ id: `CMT-${num}`, author, time: nowStr(), text: text.trim() });
+    this._save();
+  }
+
+  calcTotals(cart, address, deliveryMode, useCredit) {
+    const subtotal = cart.reduce((a, i) => a + i.price * i.qty, 0);
+    const { freeDeliveryThreshold, standardDeliveryFee, validKelurahan } = this.s.config;
+    const isPickup = deliveryMode === 'Titik Kumpul RW';
+    const isFree = isPickup || subtotal >= freeDeliveryThreshold;
+    const deliveryFee = subtotal === 0 ? 0 : (isFree ? 0 : standardDeliveryFee);
+    const creditUsed = useCredit ? Math.min(this.s.customerProfile.storeCredit, subtotal + deliveryFee) : 0;
+    const validArea = isPickup || validKelurahan.some(k => (address || '').toLowerCase().includes(k));
+    return { subtotal, deliveryFee, creditUsed, total: Math.max(0, subtotal + deliveryFee - creditUsed), isFree, remaining: Math.max(0, freeDeliveryThreshold - subtotal), validArea };
+  }
+
+  createOrder({ customer, phone, address, rtRw, deliveryMode, useCredit, items, proof }) {
+    const t = this.calcTotals(items, address, deliveryMode, useCredit);
+    if (!t.validArea) throw new Error('Pengantaran rumah khusus Kelurahan Bambu Apus, atau pilih Titik Kumpul RW.');
+    if (t.creditUsed > 0) this.s.customerProfile.storeCredit -= t.creditUsed;
+    const rwMatch = (rtRw || '').match(/RW\s*\d+/i);
+    const num = String(this.s.orders.length + 1).padStart(3, '0');
+    const o = {
+      id: `KM-052-${num}`, channel: "Pre-Order", customer, phone, address,
+      rw: rwMatch ? rwMatch[0].toUpperCase() : "RW 02", rtRw, deliveryMode,
+      createdAt: nowStr(), items: items.map(x => ({...x})),
+      subtotal: t.subtotal, deliveryFee: t.deliveryFee, creditUsed: t.creditUsed, total: t.total,
+      payment: "Pending", proof: proof || "menunggu_upload", verifiedBy: null,
+      packing: "Pending", delivery: "Pending", status: "Awaiting",
+      history: [`Pesanan dibuat (${deliveryMode})`, proof ? `Bukti (${proof}) diunggah` : "Menunggu unggah bukti transfer"]
+    };
+    this.s.orders.unshift(o);
+    this._save();
+    return o;
+  }
+
+  verifyPayment(id, decision, staff) {
+    const o = this.s.orders.find(x => x.id === id);
+    if (!o || o.payment === 'Verified') return;
+    o.payment = decision; o.verifiedBy = staff;
+    if (decision === 'Verified') {
+      o.status = 'Processing';
+      o.history.push(`Diverifikasi oleh ${staff}`);
+      // Double-entry: Cash Debit, Unearned Revenue Credit
+      this.addJournal(o.id, `Verifikasi pembayaran ${o.customer}`, "Kas Bank", "Pendapatan Diterima di Muka", o.total);
+      if (this.s.customerProfile.isMember && o.customer === this.s.customerProfile.name) {
+        this.s.customerProfile.shuPoints += Math.floor(o.subtotal / 1000);
+      }
+      this.logAudit(staff, "VERIFY_PAYMENT", `${o.id} lunas ${fmt(o.total)}`);
+    } else {
+      o.history.push(`Pembayaran ditolak oleh ${staff}`);
+    }
+    this._save();
+  }
+
+  resolveComplaint(cmpId, type, actor) {
+    const c = this.s.complaints.find(x => x.id === cmpId);
+    if (!c || c.status !== 'Open') return;
+    c.status = 'Resolved';
+    if (type === 'Credit') {
+      c.resolution = `Saldo Kredit ${fmt(c.amount)}`;
+      this.s.customerProfile.storeCredit += c.amount;
+      this.addJournal(c.id, `Kompensasi saldo kredit ${c.customer}`, "Beban Kompensasi", "Utang Voucher Warga", c.amount);
+    } else {
+      c.resolution = `Refund Kas ${fmt(c.amount)}`;
+      this.s.expenses.unshift({ id: `REF-${c.id}`, date: "Hari ini", group: "Biaya Tak Terduga", category: "Refund", desc: `Refund ${c.orderId}: ${c.issue}`, amount: c.amount });
+      this.addJournal(c.id, `Refund tunai ${c.orderId}`, "Retur & Refund", "Kas Bank", c.amount);
+    }
+    this.logAudit(actor, "RESOLVE_COMPLAINT", `${c.id} (${c.orderId}) → ${c.resolution}`);
+    this._save();
+  }
+
+  addExpense({ group, category, desc, amount }, actor) {
+    const num = String(this.s.expenses.length + 1).padStart(2, '0');
+    const exp = { id: `EXP-${num}`, date: "Hari ini", group, category, desc, amount: Number(amount) };
+    this.s.expenses.unshift(exp);
+    this.addJournal(exp.id, `${group} — ${category}: ${desc}`, `Beban ${category}`, "Kas Bank", exp.amount);
+    this.logAudit(actor, "ADD_EXPENSE", `${exp.id} (${group} / ${category}): ${desc} sebesar ${fmt(exp.amount)}`);
+    this._save();
+    return exp;
+  }
+
+  getFinance() {
+    const paidOrders = this.s.orders.filter(o => o.payment === 'Verified' && o.status !== 'Cancelled');
+    const revenue = paidOrders.reduce((a, o) => a + o.subtotal, 0);
+    const deliveryRev = paidOrders.reduce((a, o) => a + o.deliveryFee, 0);
+    const cogs = paidOrders.reduce((a, o) => a + o.items.reduce((s, i) => s + (i.cost * i.qty), 0), 0);
+    const gross = revenue - cogs;
+
+    // 1. Direct Hub & Delivery Ops -> Net Operating Profit
+    const directOps = this.s.expenses.filter(e => e.group === 'Operasional Hub').reduce((a, e) => a + e.amount, 0);
+    const netOperatingProfit = (gross + deliveryRev) - directOps;
+
+    // 2. Overhead & Fixed Costs (Gaji, Listrik, Sewa, Internet) + Biaya Tak Terduga & Refund -> Laba Bersih Koperasi (Dasar SHU)
+    const overhead = this.s.expenses.filter(e => e.group === 'Overhead & Tetap').reduce((a, e) => a + e.amount, 0);
+    const unexpected = this.s.expenses.filter(e => e.group === 'Biaya Tak Terduga' || e.category === 'Refund').reduce((a, e) => a + e.amount, 0);
+    const totalExpenses = directOps + overhead + unexpected;
+    const netKoperasi = netOperatingProfit - overhead - unexpected;
+
+    // Real Cash on Hand = Total Cash In from Paid Orders - Paid POs - All Paid Expenses
+    const cashIn = paidOrders.reduce((a, o) => a + o.total, 0);
+    const cashOutPO = this.s.purchaseOrders.filter(p => p.payoutStatus === 'Paid').reduce((a, p) => a + ((p.hubStatus==='Received'?p.acceptedQty:p.qty) * p.lockedUnitPrice), 0);
+    const cashOnHand = cashIn - cashOutPO - totalExpenses + this.s.capitalMembers.reduce((a, m) => a + m.capital, 0) + this.s.b2bAccounts.reduce((a, b) => a + b.totalBalance, 0);
+    const payable = this.s.purchaseOrders.filter(p => p.payoutStatus !== 'Paid').reduce((a, p) => a + ((p.hubStatus==='Received'?p.acceptedQty:p.qty) * p.lockedUnitPrice), 0);
+
+    // BI: Product Profit Ranking
+    const prodMap = {};
+    paidOrders.forEach(o => o.items.forEach(i => {
+      if (!prodMap[i.name]) prodMap[i.name] = { name: i.name, qty: 0, rev: 0, profit: 0 };
+      prodMap[i.name].qty += i.qty;
+      prodMap[i.name].rev += i.price * i.qty;
+      prodMap[i.name].profit += (i.price - i.cost) * i.qty;
+    }));
+    const topProducts = Object.values(prodMap).sort((a, b) => b.profit - a.profit);
+
+    const b2bOrders = paidOrders.filter(o => (o.channel || '').startsWith('B2B'));
+    const retailOrders = paidOrders.filter(o => !(o.channel || '').startsWith('B2B'));
+    const b2bRevenue = b2bOrders.reduce((a, o) => a + o.subtotal, 0);
+    const retailRevenue = retailOrders.reduce((a, o) => a + o.subtotal, 0);
+    const b2bProfit = b2bOrders.reduce((a, o) => a + o.items.reduce((s, i) => s + (i.price - i.cost) * i.qty, 0), 0);
+    const retailProfit = retailOrders.reduce((a, o) => a + o.items.reduce((s, i) => s + (i.price - i.cost) * i.qty, 0), 0);
+
+    return { revenue, deliveryRev, cogs, gross, directOps, netOperatingProfit, overhead, unexpected, totalExpenses, netKoperasi, cashOnHand, payable, topProducts, b2bRevenue, retailRevenue, b2bProfit, retailProfit, b2bCount: b2bOrders.length, retailCount: retailOrders.length };
+  }
+}
+const db = new Store();
+
+// ================= UI STATE =================
+const ui = {
+  shell: 'mart',
+  buyerMode: 'retail', // 'retail' | 'b2b'
+  activeB2BId: 'B2B-01',
+  activeInvestorId: 'INV-01',
+  martTab: 'home',
+  posTab: 'overview',
+  supTab: 'quotes',
+  role: 'Super Admin',
+  supplierId: 'SUP-03',
+  cartOpen: false,
+  cart: [],
+  deliveryMode: 'Antar ke Rumah',
+  useCredit: false,
+  cat: 'Semua',
+  search: '',
+  trackId: 'KM-052-001',
+  printModal: null, // { type: 'slip' | 'po', data: ... }
+  toast: '',
+  saved: {},
+  resetArmed: false,
+  votes: {},
+  session: {},
+  authTab: 'masuk'
+};
+
+function showToast(msg) {
+  ui.toast = msg; render();
+  setTimeout(() => { if (ui.toast === msg) { ui.toast = ''; document.querySelector('.toast')?.remove(); } }, 3200);
+}
+
+function statusPill(s) {
+  const cls = ['Verified','Delivered','Packed','Received','Shipped','Confirmed','Paid','OPEN','Locked','Resolved'].includes(s) ? 'status'
+    : ['Pending','Processing','Awaiting','Scheduled','Unpaid','Ordered','Pending Lock','Open'].includes(s) ? 'status wait'
+    : ['Rejected','Cancelled'].includes(s) ? 'status bad' : 'status info';
+  return `<span class="${cls}">${s}</span>`;
+}
+
+// ================= RENDERERS =================
+const AUTH = {
+  warga: { title: 'Warga', idLabel: 'No. WhatsApp', steps: ['Isi data diri','Verifikasi OTP WhatsApp','Akun langsung aktif','Pesan sebelum batas order'],
+    fields: [['name','Nama lengkap'],['phone','No. WhatsApp','tel'],['address','Alamat (Kel. Bambu Apus)'],['rtRw','RT / RW'],['type','Keanggotaan','select',['Anggota Koperasi (simpanan pokok Rp100.000)','Warga Umum']],['pass','Kata sandi','password'],['otp','Kode OTP (demo: 1234)']] },
+  mitra: { title: 'Mitra Bisnis', idLabel: 'Email kantor', steps: ['Isi data badan usaha','Verifikasi Tim Operasional','Top-up deposit awal Rp25 juta','Pengaju pesan, Penyetuju approve'],
+    fields: [['name','Nama perusahaan / koperasi'],['type','Jenis badan usaha','select',['PT','CV','Koperasi']],['npwp','NPWP'],['nib','NIB'],['address','Alamat pengiriman'],['maker','Nama Pengaju pesanan'],['checker','Nama Penyetuju (Finance)'],['phone','No. WhatsApp','tel'],['email','Email kantor','email'],['pass','Kata sandi','password']] },
+  supplier: { title: 'Supplier', idLabel: 'No. WhatsApp', steps: ['Isi data usaha & rekening','Kurasi & verifikasi Tim Operasional','Akun aktif','Ajukan harga, terima PO, dibayar'],
+    fields: [['name','Nama kelompok / usaha'],['pic','Penanggung jawab'],['nib','NIK / NIB'],['location','Lokasi produksi'],['categories','Komoditas'],['capacity','Kapasitas per minggu'],['bank','Bank & nomor rekening'],['phone','No. WhatsApp','tel'],['pass','Kata sandi','password']] }
+};
+const viewRole = () => ui.shell === 'mart' ? (ui.buyerMode === 'b2b' ? 'mitra' : 'warga') : ui.shell;
+const normId = v => String(v || '').toLowerCase().replace(/[^a-z0-9@.]/g, '');
+
+function renderAuth(role) {
+  const a = AUTH[role], reg = ui.authTab === 'daftar';
+  const field = ([n, label, type = 'text', opts]) => `<div class="field" style="margin-bottom:9px"><label>${label}</label>${type === 'select'
+    ? `<select class="select-ui" name="${n}" style="width:100%">${opts.map(o => `<option>${o}</option>`).join('')}</select>`
+    : `<input class="input-ui" type="${type}" name="${n}" required>`}</div>`;
+  return `<div class="section" style="max-width:920px"><div class="panel-grid-eq" style="align-items:start">
+    <div class="panel"><h3 style="margin-bottom:12px">Alur ${a.title}</h3>
+      ${a.steps.map((t, i) => `<div class="activity"><span class="status">${i+1}</span><b>${t}</b></div>`).join('')}
+      <div class="note-box" style="margin:14px 0 0">Mode demo: jangan pakai kata sandi atau data asli.</div></div>
+    <div class="panel">
+      <div class="filter-bar">${[['masuk','Masuk'],['daftar','Daftar']].map(([v,l]) => `<button class="cat-pill ${(reg?'daftar':'masuk')===v?'active':''}" data-act="auth-tab" data-val="${v}">${l}</button>`).join('')}</div>
+      <form id="auth-form">
+        ${reg ? a.fields.map(field).join('') + '<label style="display:flex;gap:8px;font-size:12px;margin:6px 0 12px"><input type="checkbox" name="consent" required> Saya setuju data saya diproses untuk layanan koperasi.</label>'
+              : field(['login', a.idLabel]) + field(['pass','Kata sandi','password'])}
+        <button type="submit" class="btn btn-forest" style="width:100%">${reg ? 'Daftar' : 'Masuk'}</button>
+      </form>
+      ${reg ? '' : '<button class="btn btn-outline btn-sm" style="width:100%;margin-top:8px" data-act="demo-login">Pakai akun demo</button>'}
+    </div></div></div>`;
+}
+
+function enter(acc) {
+  const s = db.s;
+  if (acc.role === 'warga') {
+    const cur = s.accounts.find(x => x.id === s.activeWarga);
+    if (cur) cur.profile = { ...s.customerProfile };
+    s.customerProfile = { ...acc.profile }; s.activeWarga = acc.id; ui.trackId = ''; ui.martTab = 'home';
+  } else if (acc.role === 'mitra') { ui.activeB2BId = acc.ref; ui.martTab = 'account'; }
+  else { ui.supplierId = acc.ref; ui.supTab = 'quotes'; }
+  ui.session[acc.role] = acc.id; ui.cart = []; ui.useCredit = false; db._save();
+  showToast(`Selamat datang, ${acc.name}!`);
+}
+
+function handleAuth(f) {
+  const role = viewRole(), list = db.s.accounts;
+  if (ui.authTab !== 'daftar') {
+    const acc = list.find(x => x.role === role && normId(x.login) === normId(f.login) && x.pass === f.pass);
+    if (!acc) throw new Error('Akun atau kata sandi salah.');
+    if (acc.status !== 'Aktif') throw new Error(acc.status === 'Menunggu' ? 'Akun masih menunggu verifikasi Tim Operasional.' : 'Pendaftaran ditolak.');
+    return enter(acc);
+  }
+  const login = role === 'mitra' ? f.email : f.phone;
+  if (list.some(x => x.role === role && normId(x.login) === normId(login))) throw new Error('Akun sudah terdaftar, silakan Masuk.');
+  if (role === 'warga' && f.otp !== '1234') throw new Error('Kode OTP salah (demo: 1234).');
+  const { pass, otp, consent, ...data } = f;
+  const acc = { id: 'ACC-' + Date.now(), role, login, pass, name: f.name, data, status: role === 'warga' ? 'Aktif' : 'Menunggu' };
+  if (role === 'warga') acc.profile = { name: f.name, phone: f.phone, address: f.address, rtRw: f.rtRw, isMember: f.type.startsWith('Anggota'), shuPoints: 0, storeCredit: 0 };
+  list.push(acc); db._save();
+  if (role === 'warga') return enter(acc);
+  ui.authTab = 'masuk'; showToast('Pendaftaran terkirim. Menunggu verifikasi Tim Operasional.');
+}
+
+function decideRegistration(id, ok) {
+  const s = db.s, acc = s.accounts.find(x => x.id === id);
+  if (!acc || acc.status !== 'Menunggu') return;
+  const d = acc.data;
+  if (ok && acc.role === 'mitra') {
+    acc.ref = `B2B-0${s.b2bAccounts.length + 1}`;
+    s.b2bAccounts.push({ id: acc.ref, name: d.name, type: d.type, pic: d.maker, approver: d.checker, phone: d.phone, address: d.address, totalBalance: 0, lockedDeposit: 10000000, discountPct: 15, moqStep: 25, status: 'Active' });
+  } else if (ok) {
+    acc.ref = `SUP-0${s.suppliers.length + 1}`;
+    s.suppliers.push({ id: acc.ref, name: d.name, location: d.location, contact: d.phone, bank: d.bank, categories: d.categories, acceptance: 100, active: true });
+  }
+  acc.status = ok ? 'Aktif' : 'Ditolak';
+  db.logAudit(ui.role, 'VERIFIKASI_AKUN', `${acc.name}: ${acc.status}`); db._save();
+  showToast(`${acc.name}: ${acc.status}`);
+}
+
+function renderTopline() {
+  const view = ui.shell === 'mart' ? (ui.buyerMode === 'b2b' ? 'mitra' : 'warga') : ui.shell;
+  const views = [['warga','Warga'],['mitra','Mitra Bisnis'],['pos','Tim Operasional'],['supplier','Supplier'],['investor','Pemilik Modal']];
+  return `
+    <div class="topline">
+      <div class="topline-left"><span class="pulse-dot"></span><b>KOMETA · Demo</b></div>
+      <div class="top-actions">
+        <span class="view-label">Lihat sebagai:</span>
+        ${views.map(([v,label]) => `<button class="${view===v?'active':''}" data-act="view" data-val="${v}">${label}</button>`).join('')}
+        <button data-act="backup-json" title="Simpan backup data lokal">Backup</button>
+        <button class="reset" data-act="reset">${ui.resetArmed ? 'Klik lagi: hapus data' : 'Reset'}</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderMart() {
+  const s = db.get();
+  const cp = s.customerProfile;
+  const count = ui.cart.reduce((a, i) => a + i.qty, 0);
+  const isB2B = ui.buyerMode === 'b2b';
+  const b2b = db.getActiveB2B(ui.activeB2BId);
+  const tabs = isB2B
+    ? [['account','Dashboard Akun'],['catalog','Katalog Mitra']]
+    : [['home','Beranda'],['catalog','Produk Segar'],['packages','Paket Keluarga'],['orders','Pesanan Saya'],['account','Akun Saya']];
+  const header = `
+    <header class="mart-header">
+      <div class="brand" data-act="mart-tab" data-val="${isB2B?'account':'home'}">
+        <div class="mark">K</div>
+        <div><div class="brand-name">KOMETA${isB2B?' Bisnis':''}</div><div class="brand-sub">${isB2B?'Portal pengadaan mitra':'Belanja segar warga'}</div></div>
+      </div>
+      <nav class="nav">
+        ${tabs.map(([v,label]) => `<button class="${ui.martTab===v?'active':''}" data-act="mart-tab" data-val="${v}">${label}</button>`).join('')}
+        <button data-act="logout">Keluar</button>
+        <button class="cart-pill" data-act="toggle-cart">Keranjang <span class="cart-badge">${count}</span></button>
+      </nav>
+    </header>
+    <div class="cutoff-strip" style="${isB2B?'background:#fef3dc;color:#7c2d12;border-color:#fde68a':''}">
+      ${isB2B
+        ? `<span><b>${b2b.name}</b> · Saldo aktif <b>${fmt(Math.max(0, b2b.totalBalance - b2b.lockedDeposit))}</b></span>`
+        : `<span>Halo, <b>${cp.name}</b> · Batas order <b>${s.config.cycle.cutoff}</b> · Gratis ongkir di <b>Titik Kumpul RW</b></span>`}
+    </div>
+  `;
+
+  let body = '';
+  if (ui.martTab === 'home') {
+    const c = s.config.cycle;
+    body = `
+      <div class="hero">
+        <div class="hero-inner">
+          <div>
+            <div class="eyebrow">Good food. Stronger communities.</div>
+            <h1>Pangan terbaik, tumbuh bersama petani.</h1>
+            <p>Harga minggu ini telah diikat langsung bersama petani mitra. Belanja lebih hemat lewat Titik Kumpul RW atau antar langsung ke rumah Anda setiap Minggu pagi.</p>
+            <div class="hero-buttons">
+              <button class="btn btn-lime" data-act="mart-tab" data-val="catalog">Jelajahi produk</button>
+              <button class="btn btn-ghost" data-act="repeat-last">↻ Pesan Ulang Minggu Lalu</button>
+            </div>
+          </div>
+          <div class="cycle-card">
+            <div class="cycle-top"><strong>Belanja Minggu Ini</strong><span class="pill">PESANAN DIBUKA</span></div>
+            <div class="cycle-row"><span>Periode pemesanan</span><b>${c.period}</b></div>
+            <div class="cycle-row"><span>Pengantaran</span><b>${c.delivery}</b></div>
+            <div class="cycle-row"><span>Titik Kumpul RW</span><b>Gratis Ongkir (Tanpa Min.)</b></div>
+            <div class="cycle-row"><span>Keanggotaan</span><b>${cp.isMember ? 'Anggota KOMETA' : 'Warga Umum'}</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div><div class="eyebrow" style="color:#4b7d63">Dipilih untuk keluarga</div><h2>Belanja yang lebih dekat dengan sumbernya.</h2></div>
+          <button class="text-link" data-act="mart-tab" data-val="catalog">Lihat semua produk ↗</button>
+        </div>
+        <div class="product-grid">${s.products.filter(p => p.active).slice(0, 4).map(renderProductCard).join('')}</div>
+      </div>
+    `;
+  } else if (ui.martTab === 'catalog') {
+    const activeProds = s.products.filter(p => p.active);
+    const cats = ['Semua', ...new Set(activeProds.map(p => p.cat))];
+    const filtered = activeProds.filter(p => (ui.cat === 'Semua' || p.cat === ui.cat) && (p.name.toLowerCase().includes(ui.search.toLowerCase()) || p.origin.toLowerCase().includes(ui.search.toLowerCase())));
+    body = `
+      <div class="section">
+        <div class="section-head"><div><h2>${isB2B?'Katalog grosir mitra':'Produk pilihan untuk rumah.'}</h2><p>${isB2B?'Harga khusus mitra, pemesanan per kelipatan 25.':'Harga minggu ini diikat langsung bersama petani mitra.'}</p></div></div>
+        <div class="filter-bar">
+          ${cats.map(c => `<button class="cat-pill ${ui.cat===c?'active':''}" data-act="cat" data-val="${c}">${c}</button>`).join('')}
+          <input class="search-input" placeholder="Cari produk atau petani..." value="${ui.search}" data-inp="search" />
+        </div>
+        <div class="product-grid">${filtered.map(renderProductCard).join('')}</div>
+      </div>
+    `;
+  } else if (ui.martTab === 'packages') {
+    body = `
+      <div class="section">
+        <div class="section-head"><div><h2>Paket kebutuhan keluarga.</h2><p>Pilihan praktis dan hemat untuk stok dapur mingguan.</p></div></div>
+        <div class="benefits" style="margin-top:0">
+          ${s.packages.map(pkg => `
+            <div class="benefit" style="display:flex;flex-direction:column;justify-content:space-between">
+              <div><div class="ico">${pkg.ico}</div><h3>${pkg.name}</h3><p style="margin-bottom:14px">${pkg.desc}</p></div>
+              <div><div class="price">${fmt(pkg.price)}</div><button class="add-btn" data-act="add-pkg" data-id="${pkg.id}">Tambah paket ke keranjang</button></div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  } else if (ui.martTab === 'orders') {
+    const mine = s.orders.filter(x => x.channel === 'Pre-Order' && (x.customer === cp.name || x.id === ui.trackId));
+    const o = mine.find(x => x.id === ui.trackId) || mine[0];
+    const waText = o ? encodeURIComponent(`Halo Admin KOMETA, saya ingin konfirmasi pesanan ${o.id} a.n. ${o.customer} total ${fmt(o.total)}.`) : '';
+    body = `
+      <div class="section">
+        <div class="section-head">
+          <div><h2>Pesanan Saya</h2></div>
+          <select class="select-ui" data-inp="track" style="min-width:240px">
+            ${mine.map(x => `<option value="${x.id}" ${o && o.id===x.id?'selected':''}>${x.id} — ${fmt(x.total)}</option>`).join('')}
+          </select>
+        </div>
+        ${o ? `
+          <div class="panel">
+            <div class="panel-title">
+              <div><h3>${o.id} · ${o.customer}</h3><small>${o.deliveryMode} · ${o.address} (${o.rtRw})</small></div>
+              <div style="display:flex;gap:8px;align-items:center">
+                ${statusPill(o.status)}
+                <a href="https://wa.me/${s.config.waAdmin}?text=${waText}" target="_blank" class="btn btn-wa btn-sm" style="text-decoration:none">Konfirmasi via WhatsApp</a>
+              </div>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><div class="metric-top">Pembayaran</div><div style="margin-top:8px">${statusPill(o.payment)}</div><small>Bukti: ${o.proof}</small></div>
+              <div class="metric"><div class="metric-top">Pengemasan</div><div style="margin-top:8px">${statusPill(o.packing)}</div><small>Hub Bambu Apus</small></div>
+              <div class="metric"><div class="metric-top">Pengantaran</div><div style="margin-top:8px">${statusPill(o.delivery)}</div><small>${o.deliveryMode}</small></div>
+              <div class="metric"><div class="metric-top">Total Bayar</div><strong style="font-size:19px">${fmt(o.total)}</strong><small>Kredit dipakai: ${fmt(o.creditUsed)}</small></div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);flex-wrap:wrap;gap:10px">
+              <small style="color:var(--muted)">Ada barang rusak / kurang timbangan?</small>
+              <button class="btn btn-outline btn-sm" data-act="report-issue" data-id="${o.id}">Laporkan Masalah (Komplain)</button>
+            </div>
+          </div>
+        ` : ''}
+      </div>
+    `;
+  } else if (ui.martTab === 'account') {
+    if (ui.buyerMode === 'b2b') {
+      const b = db.getActiveB2B(ui.activeB2BId);
+      const spendable = Math.max(0, b.totalBalance - b.lockedDeposit);
+      const isLow = spendable < 3000000;
+      const myReqs = s.b2bPendingApprovals.filter(r => r.b2bId === b.id);
+      const myStds = s.standingOrders.filter(st => st.b2bId === b.id);
+      const myB2BOrders = s.orders.filter(o => o.customer === b.name);
+      body = `
+        <div class="section">
+          <div class="section-head">
+            <div><div class="eyebrow" style="color:#4b7d63">Akun Mitra Bisnis</div><h2>${b.name}</h2><p>${b.type} · Pengaju: ${b.pic.replace(' (Maker)','')} · Penyetuju: ${b.approver.replace(' / Checker','')}</p></div>
+            
+          </div>
+          ${isLow ? `<div class="note-box" style="background:#fceae8;border-color:#f5c2bc;color:#991b1b"><b>⚠ Peringatan Saldo Menipis (Low-Balance Alert):</b> Saldo Aktif Anda tinggal <b>${fmt(spendable)}</b> (di bawah Rp3.000.000). Segera lakukan Top-Up Deposit agar pesanan kelipatan 25/50 tidak tertahan.</div>` : ''}
+          <div class="metric-grid">
+            <div class="metric"><div class="metric-top">Total Saldo Deposit</div><strong>${fmt(b.totalBalance)}</strong><small>Wajib awal: Rp25.000.000</small></div>
+            <div class="metric"><div class="metric-top">Saldo Mengendap (Terkunci)</div><strong class="warn-text">${fmt(b.lockedDeposit)}</strong><small>Jaminan kerjasama</small></div>
+            <div class="metric"><div class="metric-top">Saldo Aktif Siap Belanja</div><strong class="${isLow?'danger-text':'positive'}">${fmt(spendable)}</strong><small>Auto-debit setelah Approve</small></div>
+            <div class="metric"><div class="metric-top">Volume Tier Diskon</div><strong class="positive">15% – 20%</strong><small>25: 15% · 100: 17% · ≥250: 20%</small></div>
+          </div>
+
+          <div class="panel-grid">
+            <div class="panel">
+              <div class="panel-title"><h3>Top-Up Saldo Deposit B2B</h3><small>Otomatis masuk Double-Entry Ledger</small></div>
+              <form id="b2b-topup-form" class="form-grid-2">
+                <div class="field"><label>Nominal Top-Up (Rp)</label><input class="input-ui" type="number" name="amount" min="1000000" step="1000000" value="10000000" required></div>
+                <div class="field"><label>Bukti Transfer (Opsional)</label><input class="input-ui" type="file" name="proof"></div>
+                <div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap">
+                  <button type="submit" class="btn btn-forest btn-sm">＋ Konfirmasi Top-Up Deposit</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-act="b2b-topup" data-id="${b.id}" data-amt="5000000">Cepat +Rp5 Jt</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-act="b2b-topup" data-id="${b.id}" data-amt="25000000">Cepat +Rp25 Jt</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="panel">
+              <div class="panel-title"><h3>Kontrak Pasokan Rutin (Standing Order)</h3><small>1-Klik buat order rutin</small></div>
+              ${myStds.length === 0 ? '<p style="font-size:12px;color:var(--muted)">Belum ada kontrak rutin.</p>' : myStds.map(st => `
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)">
+                  <div><b style="font-size:12.5px">${st.productName} (${st.qty} ${st.unit})</b><div style="font-size:11px;color:var(--muted)">${st.schedule}</div></div>
+                  <button class="btn btn-outline btn-sm" data-act="run-standing" data-id="${st.id}">Ajukan Sekarang</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title"><h3>Antrean Approval Berjenjang (Maker → Checker)</h3><small>Checker: ${b.approver}</small></div>
+            <div class="table-wrap"><table>
+              <thead><tr><th>Req ID</th><th>Maker</th><th>Item & Qty</th><th>Diskon Tier</th><th>Total Potong Saldo</th><th>Status</th><th>Aksi Checker</th></tr></thead>
+              <tbody>
+                ${myReqs.length === 0 ? '<tr><td colspan="7" style="color:var(--muted)">Tidak ada pengajuan menunggu approval.</td></tr>' : myReqs.map(r => `
+                  <tr>
+                    <td><b>${r.id}</b><br><small style="color:var(--muted)">${r.createdAt}</small></td>
+                    <td>${r.maker}</td>
+                    <td>${r.items.map(i=>`${i.name} ×${i.qty}`).join(', ')}</td>
+                    <td><span class="status">${r.tierDiscountPct}% OFF</span></td>
+                    <td><b>${fmt(r.netTotal)}</b></td>
+                    <td>${statusPill(r.status)}</td>
+                    <td>${r.status==='Pending Approval' ? `<button class="btn btn-forest btn-sm" data-act="approve-b2b" data-id="${r.id}">Approve & Potong Saldo</button>` : '<small class="positive"><b>Disetujui</b></small>'}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title"><h3>Riwayat Order B2B & Dokumen Formal (Invoice / BAST)</h3></div>
+            <div class="table-wrap"><table>
+              <thead><tr><th>Order ID</th><th>Tanggal</th><th>Total</th><th>Status</th><th>Dokumen Resmi</th></tr></thead>
+              <tbody>
+                ${myB2BOrders.length === 0 ? '<tr><td colspan="5" style="color:var(--muted)">Belum ada order B2B yang disetujui.</td></tr>' : myB2BOrders.map(o => `
+                  <tr>
+                    <td><b>${o.id}</b></td><td>${o.createdAt}</td><td><b>${fmt(o.total)}</b></td><td>${statusPill(o.status)}</td>
+                    <td><button class="btn btn-outline btn-sm" data-act="print-b2b-inv" data-id="${o.id}">🖨 Cetak Invoice & BAST</button></td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table></div>
+          </div>
+        </div>
+      `;
+    } else {
+      body = `
+        <div class="section">
+          <div class="section-head"><div><h2>${cp.name}</h2><p>${cp.address} · ${cp.rtRw} · ${cp.phone}</p></div></div>
+          <div class="metric-grid">
+            <div class="metric"><div class="metric-top">Status Keanggotaan</div><strong style="font-size:18px" class="positive">Anggota KOMETA</strong><small>Aktif · Kel. Bambu Apus</small></div>
+            <div class="metric"><div class="metric-top">Poin Kontribusi SHU</div><strong>${cp.shuPoints} Poin</strong><small>Akumulasi belanja koperasi</small></div>
+            <div class="metric"><div class="metric-top">Saldo Kredit / Voucher</div><strong class="positive">${fmt(cp.storeCredit)}</strong><small>Bisa langsung dipakai checkout</small></div>
+            <div class="metric"><div class="metric-top">Total Transaksi</div><strong>${s.orders.filter(x=>x.customer===cp.name).length}</strong><small>Siklus berjalan</small></div>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  return header + body + renderCartDrawer();
+}
+
+function renderProductCard(p) {
+  const inCart = ui.cart.find(c => c.productId === p.id);
+  return `
+    <article class="product">
+      <div class="product-art">${p.emoji}<small>${p.origin}</small></div>
+      <div class="product-body">
+        <div>
+          <div class="product-meta"><span>${p.cat}</span>${p.lockStatus==='Locked'?'<span class="status">Harga Terkunci</span>':'<span class="status wait">Update Harga</span>'}</div>
+          <h3>${p.name}</h3>
+          <p>${p.desc}</p>
+        </div>
+        <div>
+          ${ui.buyerMode === 'b2b' ? (() => {
+            const b = db.getActiveB2B(ui.activeB2BId);
+            const safe = db.getSafeB2BUnitPrice(p.price, p.lockedCost, b.discountPct);
+            return `<div class="price">${fmt(safe.finalPrice)} <small>/ ${p.unit}</small><div style="font-size:11px;color:var(--muted);font-weight:500"><s style="opacity:.7">${fmt(p.price)}</s> <span class="status" style="padding:1px 6px;font-size:9.5px">Harga Mitra</span></div></div>`;
+          })() : `<div class="price">${fmt(p.price)} <small>/ ${p.unit}</small></div>`}
+          ${(() => {
+            const step = ui.buyerMode === 'b2b' ? 25 : 1;
+            return inCart ? `
+              <div class="qty-inline">
+                <button data-act="qty" data-id="${p.id}" data-d="-${step}">−${step>1?step:''}</button>
+                <span>${inCart.qty} ${ui.buyerMode==='b2b'?'(kelipatan 25)':'di keranjang'}</span>
+                <button data-act="qty" data-id="${p.id}" data-d="${step}">+${step>1?step:''}</button>
+              </div>
+            ` : `<button class="add-btn" data-act="add" data-id="${p.id}">${ui.buyerMode==='b2b'?'+ Tambah 25 (MOQ B2B)':'Tambah ke keranjang'}</button>`;
+          })()}
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function renderCartDrawer() {
+  const s = db.get();
+  const cp = s.customerProfile;
+  if (ui.buyerMode === 'b2b') {
+    const b = db.getActiveB2B(ui.activeB2BId);
+    const spendable = Math.max(0, b.totalBalance - b.lockedDeposit);
+    const totalQty = ui.cart.reduce((a, i) => a + i.qty, 0);
+    const tierPct = db.getB2BTierDiscount(b, totalQty);
+    const pubSub = ui.cart.reduce((a, i) => a + i.price * i.qty, 0);
+    const netTotal = ui.cart.reduce((a, i) => a + db.getSafeB2BUnitPrice(i.price, i.cost, tierPct).finalPrice * i.qty, 0);
+    const disc = Math.max(0, pubSub - netTotal);
+    const enough = netTotal <= spendable;
+    return `
+      <div class="drawer-backdrop ${ui.cartOpen?'open':''}" data-act="close-drawer-bg">
+        <div class="drawer">
+          <div class="drawer-head"><h3>Keranjang B2B (Kelipatan 25)</h3><button class="btn btn-outline btn-sm" data-act="toggle-cart">Tutup ✕</button></div>
+          <div class="drawer-body">
+            ${ui.cart.length === 0 ? `<p style="color:var(--muted);text-align:center;margin-top:40px">Keranjang B2B masih kosong.</p>` : `
+              <div class="note-box" style="${enough?'':'background:#fceae8;border-color:#f5c2bc;color:#991b1b'}">
+                <b>${b.name}</b> · Total Qty: <b>${totalQty}</b> (Tier Diskon: <b>${tierPct}%</b>)<br>
+                Saldo Aktif: <b>${fmt(spendable)}</b> (Mengendap: ${fmt(b.lockedDeposit)}).<br>
+                ${enough ? 'Pengajuan akan masuk ke Checker untuk Approval sebelum potong saldo.' : '<b>Saldo Aktif tidak mencukupi!</b> Silakan Top-Up Deposit di halaman Akun.'}
+              </div>
+              ${ui.cart.map(i => `
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)">
+                  <div><b style="font-size:12.5px">${i.name}</b><div style="font-size:11px;color:var(--muted)"><s>${fmt(i.price)}</s> <b>${fmt(db.getSafeB2BUnitPrice(i.price, i.cost, tierPct).finalPrice)}</b> / ${i.unit}</div></div>
+                  <div class="qty-inline" style="gap:6px;padding:3px 6px">
+                    <button style="width:26px;height:22px;font-size:11px" data-act="qty" data-id="${i.productId}" data-d="-25">−25</button>
+                    <span>${i.qty}</span>
+                    <button style="width:26px;height:22px;font-size:11px" data-act="qty" data-id="${i.productId}" data-d="25">+25</button>
+                  </div>
+                </div>
+              `).join('')}
+              <form id="b2b-checkout-form" style="margin-top:16px">
+                <div class="field" style="margin-bottom:12px"><label>Catatan Pengiriman B2B</label><input class="input-ui" name="notes" placeholder="Contoh: Kirim ke gudang dapur jam 06:00"></div>
+                <button type="submit" class="btn btn-forest" style="width:100%">Ajukan ke Checker (Maker–Checker) · ${fmt(netTotal)}</button>
+              </form>
+            `}
+          </div>
+          ${ui.cart.length > 0 ? `
+            <div class="drawer-foot">
+              <div style="display:flex;justify-content:space-between;font-size:12px"><span>Harga Publish (${totalQty} unit)</span><b>${fmt(pubSub)}</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:#1d7a53"><span>Diskon Volume Tier (${tierPct}%)</span><b>− ${fmt(disc)}</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:15px;color:var(--forest);margin-top:6px"><b>Estimasi Potong Saldo</b><b>${fmt(netTotal)}</b></div>
+            </div>
+          ` : ''}
+        </div>
+      </div>
+    `;
+  }
+  const t = db.calcTotals(ui.cart, cp.address, ui.deliveryMode, ui.useCredit);
+  const pct = Math.min(100, Math.round((t.subtotal / s.config.freeDeliveryThreshold) * 100));
+  return `
+    <div class="drawer-backdrop ${ui.cartOpen?'open':''}" data-act="close-drawer-bg">
+      <div class="drawer">
+        <div class="drawer-head"><h3>Keranjang Belanja</h3><button class="btn btn-outline btn-sm" data-act="toggle-cart">Tutup ✕</button></div>
+        <div class="drawer-body">
+          ${ui.cart.length === 0 ? `<p style="color:var(--muted);text-align:center;margin-top:40px">Keranjang Anda masih kosong.</p>` : `
+            <div class="note-box">
+              ${t.isFree ? '<b>Gratis Ongkir Aktif!</b>' : `Tambah <b>${fmt(t.remaining)}</b> lagi atau pilih <b>Titik Kumpul RW</b> untuk Gratis Ongkir.`}
+              <div class="progress-track"><div class="progress-fill" style="width:${t.isFree?100:pct}%"></div></div>
+            </div>
+            ${ui.cart.map(i => `
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)">
+                <div><b style="font-size:12.5px">${i.name}</b><div style="font-size:11px;color:var(--muted)">${fmt(i.price)} / ${i.unit}</div></div>
+                <div class="qty-inline" style="gap:8px;padding:3px 6px">
+                  <button style="width:22px;height:22px;font-size:13px" data-act="qty" data-id="${i.productId}" data-d="-1">−</button>
+                  <span>${i.qty}</span>
+                  <button style="width:22px;height:22px;font-size:13px" data-act="qty" data-id="${i.productId}" data-d="1">+</button>
+                </div>
+              </div>
+            `).join('')}
+
+            <form id="checkout-form" style="margin-top:16px">
+              <div class="field" style="margin-bottom:10px">
+                <label>Metode Pengiriman</label>
+                <select class="select-ui" name="deliveryMode" data-inp="deliv-mode" style="width:100%">
+                  <option value="Antar ke Rumah" ${ui.deliveryMode==='Antar ke Rumah'?'selected':''}>Antar ke Rumah (Gratis ≥ ${fmt(s.config.freeDeliveryThreshold)})</option>
+                  <option value="Titik Kumpul RW" ${ui.deliveryMode==='Titik Kumpul RW'?'selected':''}>Ambil di Titik Kumpul RW (Gratis Ongkir!)</option>
+                </select>
+              </div>
+              ${cp.storeCredit > 0 ? `
+                <label style="display:flex;align-items:center;gap:8px;font-size:12px;margin-bottom:12px;cursor:pointer;color:var(--forest);font-weight:700">
+                  <input type="checkbox" style="width:auto" data-inp="use-credit" ${ui.useCredit?'checked':''}> Gunakan Saldo Kredit (${fmt(cp.storeCredit)})
+                </label>
+              ` : ''}
+              <div class="field" style="margin-bottom:9px"><label>Nama Penerima</label><input class="input-ui" name="name" value="${cp.name}" required></div>
+              <div class="field" style="margin-bottom:9px"><label>WhatsApp</label><input class="input-ui" name="phone" value="${cp.phone}" required></div>
+              <div class="field" style="margin-bottom:9px"><label>Alamat / Titik Kumpul</label><input class="input-ui" name="address" value="${ui.deliveryMode==='Titik Kumpul RW'?s.config.pickupPoints[0].label:cp.address}" required></div>
+              <div class="field" style="margin-bottom:9px"><label>RT / RW</label><input class="input-ui" name="rtRw" value="${cp.rtRw}" required></div>
+              <div class="field" style="margin-bottom:12px"><label>Bukti Transfer (Opsional)</label><input type="file" class="input-ui" name="proof"></div>
+              <button type="submit" class="btn btn-forest" style="width:100%">Konfirmasi Pesanan · ${fmt(t.total)}</button>
+            </form>
+          `}
+        </div>
+        ${ui.cart.length > 0 ? `
+          <div class="drawer-foot">
+            <div style="display:flex;justify-content:space-between;font-size:12px"><span>Subtotal</span><b>${fmt(t.subtotal)}</b></div>
+            <div style="display:flex;justify-content:space-between;font-size:12px"><span>Ongkir</span><b>${t.deliveryFee===0?'GRATIS':fmt(t.deliveryFee)}</b></div>
+            ${t.creditUsed>0?`<div style="display:flex;justify-content:space-between;font-size:12px;color:#1d7a53"><span>Saldo Kredit</span><b>− ${fmt(t.creditUsed)}</b></div>`:''}
+            <div style="display:flex;justify-content:space-between;font-size:15px;color:var(--forest);margin-top:6px"><b>Total Bayar</b><b>${fmt(t.total)}</b></div>
+          </div>
+        ` : ''}
+      </div>
+    </div>
+  `;
+}
+
+// ================= OPERATIONS (ENTERPRISE ERP) =================
+const POS_MENU = [
+  { g: 'Ringkasan', id: 'overview', ico: '◫', label: 'Executive Overview' },
+  { g: 'Ringkasan', id: 'analytics', ico: '📊', label: 'Analitik & Dampak' },
+  { g: 'Koperasi', id: 'verif', ico: '✅', label: 'Verifikasi Pendaftaran' },
+  { g: 'Koperasi', id: 'members', ico: '👥', label: 'Anggota & Simpanan' },
+  { g: 'Koperasi', id: 'shu', ico: '🎁', label: 'SHU Anggota' },
+  { g: 'Koperasi', id: 'rat', ico: '🗳', label: 'RAT & Voting' },
+  { g: 'Perdagangan', id: 'rekap', ico: '🧮', label: 'Rekap Pre-Order' },
+  { g: 'Perdagangan', id: 'b2b', ico: '🏢', label: 'Akun B2B & Koperasi' },
+  { g: 'Perdagangan', id: 'pricing', ico: '🔒', label: 'Pricing & Price Lock' },
+  { g: 'Perdagangan', id: 'procurement', ico: '⇄', label: 'Procurement & Payout' },
+  { g: 'Perdagangan', id: 'farmers', ico: '🌱', label: 'Petani Mitra' },
+  { g: 'Perdagangan', id: 'walkin', ico: '⚡', label: 'Walk-In POS (Hub)' },
+  { g: 'Perdagangan', id: 'orders', ico: '▤', label: 'Orders' },
+  { g: 'Perdagangan', id: 'warehouse', ico: '▦', label: 'Warehouse & QC' },
+  { g: 'Perdagangan', id: 'delivery', ico: '⌁', label: 'Manifest & Packing' },
+  { g: 'Perdagangan', id: 'complaints', ico: '⚑', label: 'After-Sales & Voucher' },
+  { g: 'Keuangan & Kontrol', id: 'payments', ico: '↗', label: 'Payment Review' },
+  { g: 'Keuangan & Kontrol', id: 'expenses', ico: '🧾', label: 'Biaya & Overhead' },
+  { g: 'Keuangan & Kontrol', id: 'finance', ico: '◈', label: 'Finance & Double-Entry' },
+  { g: 'Keuangan & Kontrol', id: 'audit', ico: '🛡', label: 'Audit Trail' }
+];
+const EXTRA_PERMS = { Procurement: ['rekap','farmers'], Finance: ['analytics','members','shu','rat'], Warehouse: ['rekap'] };
+const tbl = (head, rows) => `<div class="panel"><div class="table-wrap"><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+const cards = list => `<div class="metric-grid">${list.map(([a,b,c])=>`<div class="metric"><div class="metric-top">${a}</div><strong>${b}</strong><small>${c}</small></div>`).join('')}</div>`;
+const bars = (title, list, money) => { const max = Math.max(1, ...list.map(x=>x[1])); return `<div class="panel"><div class="panel-title"><h3>${title}</h3></div>${list.map(([l,v])=>`<div style="margin-bottom:10px;font-size:12px"><div style="display:flex;justify-content:space-between"><span>${l}</span><b>${money?fmt(v):v+'%'}</b></div><div class="progress-track"><div class="progress-fill" style="width:${v/max*100}%"></div></div></div>`).join('')}</div>`; };
+const sample = text => `<div class="note-box"><b>Data contoh untuk presentasi.</b> ${text}</div>`;
+const MEMBERS = [['Ibu Ratna Sari','RW 02',600000,250000,4200000],['Bapak Hendra Wijaya','RW 03',480000,0,3100000],['Ibu Dewi Lestari','RW 04',360000,150000,2400000],['Ibu Tini','RW 04',600000,500000,5300000],['Pak Budi','RW 03',600000,300000,3800000],['Ibu Sari','RW 02',540000,200000,4700000]];
+const AGENDA = [['Pengesahan laporan pertanggungjawaban pengurus 2026',38,4],['Pembagian SHU: Cadangan 25%, Jasa Anggota 45%, Jasa Modal 20%, Sosial & Pengurus 10%',41,2],['Buka Hub kedua di Cipayung tahun 2027',33,9]];
+
+const EXTRA_VIEWS = {
+  verif: s => { const list = s.accounts.filter(x => !x.demo);
+    return '<div class="note-box">Pendaftaran Mitra Bisnis dan Supplier diperiksa di sini. Akun warga aktif setelah OTP.</div>'
+    + (list.length ? tbl(['Nama','Jenis','Data','Status','Aksi'], list.map(x => [`<b>${x.name}</b>`, AUTH[x.role].title, `<div style="white-space:normal;min-width:200px">${AUTH[x.role].fields.filter(f => x.data[f[0]]).map(f => `${f[1]}: ${x.data[f[0]]}`).join('<br>')}</div>`, x.status,
+        x.status === 'Menunggu' ? `<button class="btn btn-forest btn-sm" data-act="verify-reg" data-id="${x.id}" data-val="ok">Setujui</button> <button class="btn btn-outline btn-sm" data-act="verify-reg" data-id="${x.id}" data-val="no">Tolak</button>` : '—']))
+      : '<div class="panel">Belum ada pendaftaran baru.</div>'); },
+  analytics: (s, fin) => cards([
+      ['Dibayar ke Petani', fmt(s.purchaseOrders.filter(p=>p.payoutStatus==='Paid').reduce((a,p)=>a+p.qty*p.lockedUnitPrice,0)), 'PO yang sudah cair'],
+      ['Mitra Petani & Peternak', s.suppliers.length, 'Jawa Barat & Jawa Tengah'],
+      ['Titik Kumpul Warga', s.config.pickupPoints.length, 'Gratis ongkir'],
+      ['Mitra Bisnis', s.b2bAccounts.length, 'Perusahaan & koperasi']])
+    + `<div class="panel-grid-eq">${bars('Profit per Produk', fin.topProducts.slice(0,6).map(p=>[p.name,p.profit]), true)}${bars('Tren Omzet 6 Minggu (contoh)', [['W47',3200000],['W48',4100000],['W49',3900000],['W50',5200000],['W51',6400000],['W52',7800000]], true)}</div>`,
+  members: () => sample('Simpanan pokok Rp100.000 per anggota.')
+    + cards([['Anggota Aktif', 52, '6 ditampilkan'], ['Simpanan Pokok', fmt(5200000), '52 × Rp100.000'], ['Simpanan Wajib', fmt(28600000), 'Iuran bulanan'], ['Simpanan Sukarela', fmt(9400000), 'Bisa ditarik']])
+    + tbl(['Anggota','RW','Pokok','Wajib','Sukarela','Status'], MEMBERS.map(m=>[`<b>${m[0]}</b>`, m[1], fmt(100000), fmt(m[2]), fmt(m[3]), '<span class="status">Aktif</span>'])),
+  shu: () => { const total = 48000000, pool = total * .45, belanja = 186000000;
+    return sample(`Simulasi SHU tahunan ${fmt(total)}. Jasa anggota dibagi sesuai porsi belanja.`)
+    + cards([['Cadangan 25%', fmt(total*.25), 'Penguatan koperasi'], ['Jasa Anggota 45%', fmt(pool), 'Sesuai belanja'], ['Jasa Modal 20%', fmt(total*.2), 'Sesuai modal'], ['Sosial & Pengurus 10%', fmt(total*.1), 'Kegiatan warga']])
+    + tbl(['Anggota','Belanja Setahun','Estimasi Jasa Anggota'], MEMBERS.map(m=>[`<b>${m[0]}</b>`, fmt(m[4]), `<b class="positive">${fmt(pool*m[4]/belanja)}</b>`])); },
+  rat: () => sample('Satu anggota satu suara, berapa pun modalnya.')
+    + AGENDA.map(([judul,ya,tidak],i) => { const v = ui.votes[i]; const y = ya+(v==='y'), t = tidak+(v==='t');
+      return `<div class="panel"><div class="panel-title"><h3>${judul}</h3><small>${y+t} dari 52 anggota</small></div>
+      <div style="font-size:12.5px">Setuju <b>${y}</b> · Tolak <b>${t}</b></div><div class="progress-track" style="margin-bottom:12px"><div class="progress-fill" style="width:${y/(y+t)*100}%"></div></div>
+      ${v ? '<span class="status">Suara Anda tercatat</span>' : `<button class="btn btn-forest btn-sm" data-act="vote" data-id="${i}" data-val="y">Setuju</button> <button class="btn btn-outline btn-sm" data-act="vote" data-id="${i}" data-val="t">Tolak</button>`}</div>`; }).join(''),
+  rekap: s => { const need = {};
+    [...s.orders.filter(o=>o.delivery!=='Delivered' && o.status!=='Cancelled' && !o.id.startsWith('B2B')), ...s.orders.filter(o=>o.id.startsWith('B2B') && o.delivery!=='Delivered'), ...s.b2bPendingApprovals.filter(q=>q.status==='Pending Approval')]
+      .forEach(o => o.items.forEach(i => need[i.productId] = (need[i.productId]||0) + i.qty));
+    return `<div class="note-box"><b>Pesanan warga & mitra dijumlahkan otomatis</b>, dikurangi stok Hub dan PO yang sedang jalan.</div>`
+    + tbl(['Produk','Dipesan','Stok Hub','Sedang di-PO','Perlu Dibeli','Aksi'], s.products.filter(p=>need[p.id]).map(p => {
+        const po = s.purchaseOrders.filter(x=>x.productId===p.id && x.hubStatus==='Ordered').reduce((a,x)=>a+x.qty,0), buy = Math.max(0, need[p.id]-p.hubStock-po);
+        return [`<b>${p.emoji} ${p.name}</b>`, need[p.id], p.hubStock, po, `<b>${buy}</b>`, buy ? `<button class="btn btn-forest btn-sm" data-act="rekap-po" data-id="${p.id}" data-d="${buy}">Buat PO</button>` : '<span class="status">Cukup</span>']; })); },
+  farmers: s => tbl(['Mitra','Lokasi','Komoditas','Lolos Mutu','Total PO'], s.suppliers.map(x=>[`<b>${x.name}</b>`, x.location, x.categories, `<span class="status">${x.acceptance}%</span>`, fmt(s.purchaseOrders.filter(p=>p.supplierId===x.id).reduce((a,p)=>a+p.qty*p.lockedUnitPrice,0))]))
+};
+
+function renderPOS() {
+  const s = db.get();
+  const roleObj = s.roles.find(r => r.role === ui.role) || s.roles[0];
+  const can = m => ui.role === 'Super Admin' || roleObj.perms.includes(m.id) || (EXTRA_PERMS[ui.role] || []).includes(m.id);
+  if (!can({ id: ui.posTab })) ui.posTab = 'overview';
+
+  return `
+    <div class="app">
+      <aside class="sidebar">
+        <div class="side-brand"><strong>KOMETA OPERATIONS</strong><span>Enterprise Hub · Bambu Apus</span></div>
+                <div class="side-nav">
+          ${(() => {
+            const badges = {
+              verif: s.accounts.filter(x => x.status === 'Menunggu').length,
+              b2b: s.b2bPendingApprovals.filter(r => r.status === 'Pending Approval').length,
+              pricing: s.products.filter(p => p.lockStatus !== 'Locked').length,
+              payments: s.orders.filter(o => o.payment === 'Pending').length,
+              complaints: s.complaints.filter(c => c.status === 'Open').length
+            };
+            return POS_MENU.filter(can).map((m, i, arr) => `${!i || arr[i-1].g !== m.g ? `<div class="side-label">${m.g}</div>` : ''}
+              <button class="${ui.posTab===m.id?'active':''}" data-act="pos-tab" data-val="${m.id}" style="justify-content:space-between">
+                <div style="display:flex;align-items:center;gap:10px"><span>${m.ico}</span>${m.label}</div>
+                ${badges[m.id] > 0 ? `<span style="background:var(--gold);color:#fff;font-size:10px;font-weight:800;padding:1px 6px;border-radius:99px">${badges[m.id]}</span>` : ''}
+              </button>
+            `).join('');
+          })()}
+        </div>
+        <div class="side-bottom">● Koperasi KOMETA<br><span style="color:#779c8b">Dari anggota, untuk anggota</span></div>
+      </aside>
+      <main class="main">
+        <div class="main-head">
+          <div>
+            <h1>${POS_MENU.find(m => m.id === ui.posTab)?.label}</h1>
+            <p>KOMETA Hub · Siklus ${s.config.cycle.code}</p>
+          </div>
+          <div class="head-right">
+            <span class="status info">ENTERPRISE SYNC</span>
+            <select class="select-ui" data-inp="role">
+              ${s.roles.map(r => `<option value="${r.role}" ${ui.role===r.role?'selected':''}>${r.role} (${r.name})</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        ${renderPosBody(ui.posTab)}
+      </main>
+    </div>
+  `;
+}
+
+function renderPosBody(tab) {
+  const s = db.get();
+  const fin = db.getFinance();
+  if (EXTRA_VIEWS[tab]) return EXTRA_VIEWS[tab](s, fin);
+
+  if (tab === 'overview') {
+    const pendingLock = s.products.filter(p => p.lockStatus !== 'Locked').length;
+    const openCmp = s.complaints.filter(c => c.status === 'Open').length;
+    const shuBase = Math.max(0, fin.netKoperasi);
+    return `
+      ${(() => {
+        const pendB2B = s.b2bPendingApprovals.filter(r => r.status === 'Pending Approval');
+        return pendB2B.length > 0 ? `
+          <div class="note-box" style="background:#fef3dc;border-color:#fde68a;color:#7c2d12;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+            <span><b>⚡ ${pendB2B.length} Order B2B Menunggu Approval Checker</b> (Total: ${fmt(pendB2B.reduce((a,x)=>a+x.netTotal,0))}) — Approve langsung tanpa perlu bolak-balik ke Mart:</span>
+            <button class="btn btn-forest btn-sm" data-act="approve-b2b" data-id="${pendB2B[0].id}">✓ Approve ${pendB2B[0].id} Sekarang</button>
+          </div>
+        ` : '';
+      })()}
+
+      <div class="metric-grid">
+        <div class="metric"><div class="metric-top">Omzet Retail (Warga) <span class="metric-icon">🛒</span></div><strong>${fmt(fin.retailRevenue)}</strong><small>${fin.retailCount} order · Profit: <b class="positive">+${fmt(fin.retailProfit)}</b></small></div>
+        <div class="metric"><div class="metric-top">Omzet B2B (PT/Koperasi) <span class="metric-icon">🏢</span></div><strong class="positive">${fmt(fin.b2bRevenue)}</strong><small>${fin.b2bCount} order · Profit: <b class="positive">+${fmt(fin.b2bProfit)}</b> (Guardrail +5%)</small></div>
+        <div class="metric"><div class="metric-top">Laba Bersih Koperasi <span class="metric-icon">✓</span></div><strong class="${fin.netKoperasi>=0?'positive':'danger-text'}">${fmt(fin.netKoperasi)}</strong><small>Setelah Overhead −${fmt(fin.overhead + fin.unexpected)}</small></div>
+        <div class="metric"><div class="metric-top">Cash on Hand (Riil) <span class="metric-icon">Rp</span></div><strong class="${fin.cashOnHand>=0?'positive':'danger-text'}">${fmt(fin.cashOnHand)}</strong><small>Utang Supplier (AP): ${fmt(fin.payable)}</small></div>
+      </div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="panel-title"><h3>BI: Ranking Produk Penyumbang Profit</h3><small>Berdasarkan pesanan lunas</small></div>
+          <div class="table-wrap"><table><thead><tr><th>Produk</th><th>Terjual</th><th>Revenue</th><th>Kontribusi Profit</th></tr></thead><tbody>
+            ${fin.topProducts.map(p => `<tr><td><b>${p.name}</b></td><td>${p.qty}</td><td>${fmt(p.rev)}</td><td><b class="positive">+${fmt(p.profit)}</b></td></tr>`).join('')}
+          </tbody></table></div>
+        </div>
+        <div class="panel">
+          <div class="panel-title">
+            <div><h3>Estimasi Pembagian SHU Koperasi</h3><small>Dihitung dari <b>Laba Bersih Koperasi</b> (${fmt(shuBase)}) setelah Gaji, Listrik & Tak Terduga</small></div>
+            <button class="text-link" data-act="pos-tab" data-val="expenses">Kelola Biaya ↗</button>
+          </div>
+          ${[['Dana Cadangan Koperasi (25%)', .25],['Jasa Anggota / Belanja (45%)', .45],['Jasa Modal Anggota (20%)', .20],['Dana Sosial & Pengurus (10%)', .10]].map(x => `
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:12.5px">
+              <span style="color:var(--muted)">${x[0]}</span><b>${fmt(shuBase * x[1])}</b>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  if (tab === 'b2b') {
+    const totalDep = s.b2bAccounts.reduce((a, x) => a + x.totalBalance, 0);
+    const totalLocked = s.b2bAccounts.reduce((a, x) => a + x.lockedDeposit, 0);
+    return `
+      <div class="note-box"><b>Manajemen Akun Perusahaan & Koperasi Mitra (B2B):</b> Atur batas <b>Saldo Mengendap (Wajib Terkunci)</b>, <b>Diskon B2B (%)</b> dari harga publish, serta catat <b>Top-Up Deposit</b> yang otomatis masuk ke Double-Entry Ledger (Debit Kas Bank / Kredit Deposit Pelanggan B2B).</div>
+      <div class="metric-grid">
+        <div class="metric"><div class="metric-top">Total Akun B2B Aktif</div><strong>${s.b2bAccounts.length}</strong><small>Perusahaan & Koperasi Mitra</small></div>
+        <div class="metric"><div class="metric-top">Total Saldo Deposit B2B</div><strong class="positive">${fmt(totalDep)}</strong><small>Dana mengendap + aktif</small></div>
+        <div class="metric"><div class="metric-top">Total Saldo Mengendap</div><strong class="warn-text">${fmt(totalLocked)}</strong><small>Terkunci sebagai jaminan</small></div>
+        <div class="metric"><div class="metric-top">Total Saldo Siap Belanja</div><strong>${fmt(totalDep - totalLocked)}</strong><small>Dapat dipakai auto-debit</small></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Daftar Akun Perusahaan & Koperasi Mitra</h3><small>Ubah aturan mengendap / diskon % atau lakukan Top-Up</small></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Perusahaan / Koperasi</th><th>Total Saldo</th><th>Saldo Mengendap (Rp)</th><th>Saldo Aktif</th><th>Diskon (%)</th><th>Top-Up Cepat</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${s.b2bAccounts.map(b => {
+              const sp = Math.max(0, b.totalBalance - b.lockedDeposit);
+              return `
+                <tr>
+                  <td><b>${b.name}</b><br><small style="color:var(--muted)">${b.type} · PIC: ${b.pic}</small></td>
+                  <td><b>${fmt(b.totalBalance)}</b></td>
+                  <td><input type="number" class="inline-num" style="width:110px" id="b2b-lock-${b.id}" value="${b.lockedDeposit}" step="1000000"></td>
+                  <td><b class="positive">${fmt(sp)}</b></td>
+                  <td><input type="number" class="inline-pct" id="b2b-disc-${b.id}" value="${b.discountPct}" min="0" max="50"> %</td>
+                  <td><button class="btn btn-outline btn-sm" data-act="b2b-topup" data-id="${b.id}" data-amt="5000000">+ Rp5 Jt</button></td>
+                  <td><button class="btn btn-forest btn-sm" data-act="b2b-save" data-id="${b.id}">Simpan Aturan</button></td>
+                </tr>
+              `;
+            }).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'pricing') {
+    return `
+      <div class="note-box"><b>Price Lock & Persenan KOMETA:</b> Ikat harga dari supplier + tentukan % KOMETA → otomatis mempublish harga baru ke <b>KOMETA Mart</b> dan mengunci harga untuk penerbitan <b>PO</b>.</div>
+      <div class="panel">
+        <div class="table-wrap"><table>
+          <thead><tr><th>Produk & Mitra</th><th>Usulan Supplier</th><th>Harga Ikat (Rp)</th><th>% KOMETA</th><th>Harga Mart</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${s.products.map(p => `
+              <tr>
+                <td><b>${p.emoji} ${p.name}</b><br><small style="color:var(--muted)">${p.origin} · /${p.unit}</small></td>
+                <td><b>${fmt(p.proposedCost)}</b></td>
+                <td><input type="number" class="inline-num" id="cost-${p.id}" value="${p.proposedCost}" step="500"></td>
+                <td><input type="number" class="inline-pct" id="pct-${p.id}" value="${p.kometaMarginPct}"> %</td>
+                <td><b style="color:var(--forest)">${fmt(p.price)}</b></td>
+                <td>${statusPill(p.lockStatus)}</td>
+                <td><button class="btn ${p.lockStatus==='Locked'?'btn-outline':'btn-forest'} btn-sm" data-act="lock-price" data-id="${p.id}">${p.lockStatus==='Locked'?'Update':'Ikat & Publish'}</button></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'procurement') {
+    const lockedProds = s.products.filter(p => p.lockStatus === 'Locked');
+    return `
+      <div class="panel">
+        <div class="panel-title"><h3>Terbitkan Purchase Order (PO) Baru</h3><small>Hanya produk dengan harga Locked</small></div>
+        <form id="po-form" class="form-grid-3">
+          <div class="field"><label>Produk (Locked)</label><select class="select-ui" name="productId" style="width:100%">${lockedProds.map(p=>`<option value="${p.id}">${p.name} — ${fmt(p.lockedCost)}/${p.unit}</option>`).join('')}</select></div>
+          <div class="field"><label>Qty Order</label><input class="input-ui" type="number" name="qty" min="1" value="5" required></div>
+          <div class="field"><label>Catatan Kualitas</label><input class="input-ui" name="notes" placeholder="Grade A, kirim Sabtu 06:00" required></div>
+          <div style="grid-column:1/-1"><button type="submit" class="btn btn-forest btn-sm">Terbitkan PO ke Supplier Portal</button></div>
+        </form>
+      </div>
+      <div class="panel">
+        <div class="panel-title"><h3>Daftar PO & Pencairan Dana Supplier (AP)</h3><small>Tagihan otomatis mengikuti Accepted Qty hasil QC</small></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>PO</th><th>Supplier & Produk</th><th>Qty (Lolos/Order)</th><th>Harga Ikat</th><th>Tagihan Riil</th><th>Status Hub</th><th>Payout</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${s.purchaseOrders.map(po => {
+              const effQty = po.hubStatus === 'Received' ? po.acceptedQty : po.qty;
+              return `
+                <tr>
+                  <td><b>${po.id}</b></td>
+                  <td><b>${po.productName}</b><br><small style="color:var(--muted)">${po.supplierName}</small></td>
+                  <td><b>${po.hubStatus==='Received'?po.acceptedQty:'-'}/${po.qty} ${po.unit}</b>${po.rejectedQty>0?`<br><small class="danger-text">Debit Note: -${po.rejectedQty}</small>`:''}</td>
+                  <td>${fmt(po.lockedUnitPrice)}</td>
+                  <td><b>${fmt(effQty * po.lockedUnitPrice)}</b></td>
+                  <td>${statusPill(po.hubStatus)}</td>
+                  <td>${statusPill(po.payoutStatus)}</td>
+                  <td style="display:flex;gap:5px">
+                    <button class="btn btn-outline btn-sm" data-act="print-po" data-id="${po.id}">Cetak PO</button>
+                    ${po.payoutStatus!=='Paid'?`<button class="btn btn-forest btn-sm" data-act="pay-po" data-id="${po.id}">Bayar Lunas</button>`:''}
+                  </td>
+                </tr>
+              `;
+            }).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  // NEW: QUICK WALK-IN POS AT HUB
+  if (tab === 'walkin') {
+    return `
+      <div class="note-box"><b>Quick Walk-In POS (Hub Flash Sale):</b> Jual sisa stok fisik di Hub Bambu Apus secara langsung (Cash / QRIS) agar <i>food waste</i> mendekati nol. Langsung memotong stok fisik & masuk ke Double-Entry Ledger.</div>
+      <div class="panel">
+        <div class="panel-title"><h3>Stok Fisik Tersedia di Hub Bambu Apus</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Produk</th><th>Stok Fisik Hub</th><th>Harga Jual</th><th>Jual Cepat (1 Unit)</th></tr></thead>
+          <tbody>
+            ${s.products.map(p => `
+              <tr>
+                <td><b>${p.emoji} ${p.name}</b> (${p.unit})</td>
+                <td><b>${p.hubStock}</b></td>
+                <td><b>${fmt(p.price)}</b></td>
+                <td style="display:flex;gap:6px">
+                  <button class="btn btn-forest btn-sm" ${p.hubStock<1?'disabled':''} data-act="walkin-sell" data-id="${p.id}" data-pay="QRIS">Jual QRIS</button>
+                  <button class="btn btn-outline btn-sm" ${p.hubStock<1?'disabled':''} data-act="walkin-sell" data-id="${p.id}" data-pay="Cash">Jual Cash</button>
+                </td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'warehouse') {
+    const incoming = s.purchaseOrders.filter(p => p.hubStatus === 'Ordered');
+    return `
+      <div class="note-box"><b>Penerimaan & QC Debit Note:</b> Masukkan jumlah barang yang <b>Lolos QC</b> dan <b>Reject/Susut</b>. Jika ada reject, tagihan ke supplier otomatis disesuaikan.</div>
+      <div class="panel">
+        <div class="panel-title"><h3>Penerimaan PO Masuk (Inbound QC)</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>PO</th><th>Produk & Supplier</th><th>Qty Order</th><th>Lolos QC</th><th>Reject/Susut</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${incoming.length === 0 ? '<tr><td colspan="6" style="color:var(--muted)">Semua PO sudah diterima di Hub.</td></tr>' : incoming.map(po => `
+              <tr>
+                <td><b>${po.id}</b></td>
+                <td><b>${po.productName}</b><br><small>${po.supplierName}</small></td>
+                <td><b>${po.qty} ${po.unit}</b></td>
+                <td><input type="number" class="inline-pct" id="acc-${po.id}" value="${po.qty}" min="0" max="${po.qty}"></td>
+                <td><input type="number" class="inline-pct" id="rej-${po.id}" value="0" min="0" max="${po.qty}"></td>
+                <td><button class="btn btn-forest btn-sm" data-act="qc-receive" data-id="${po.id}">Terima & Posting QC</button></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'delivery') {
+    const paid = s.orders.filter(o => o.payment === 'Verified');
+    return `
+      <div class="panel">
+        <div class="panel-title"><h3>Manifest Pengantaran per RW & Cetak Label Kemasan</h3><small>Dikelompokkan per RW untuk efisiensi rute kurir</small></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>RW / Mode</th><th>Order & Warga</th><th>Item</th><th>Packing</th><th>Delivery</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${paid.sort((a,b)=>a.rw.localeCompare(b.rw)).map(o => `
+              <tr>
+                <td><b>${o.rw}</b><br><small style="color:var(--muted)">${o.deliveryMode}</small></td>
+                <td><b>${o.id}</b> · ${o.customer}<br><small style="color:var(--muted)">${o.rtRw}</small></td>
+                <td>${o.items.map(i=>`${i.name} ×${i.qty}`).join(', ')}</td>
+                <td>${statusPill(o.packing)}</td>
+                <td>${statusPill(o.delivery)}</td>
+                <td style="display:flex;gap:5px">
+                  <button class="btn btn-outline btn-sm" data-act="print-slip" data-id="${o.id}">Cetak Label</button>
+                  ${o.delivery!=='Delivered'?`<button class="btn btn-forest btn-sm" data-act="deliver" data-id="${o.id}">POD Selesai</button>`:''}
+                </td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'complaints') {
+    return `
+      <div class="panel">
+        <div class="panel-title"><h3>After-Sales: Komplain Warga & Resolusi Voucher / Refund</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>ID</th><th>Order & Warga</th><th>Keluhan</th><th>Nominal</th><th>Status</th><th>Resolusi</th></tr></thead>
+          <tbody>
+            ${s.complaints.map(c => `
+              <tr>
+                <td><b>${c.id}</b></td><td><b>${c.orderId}</b> · ${c.customer}</td><td>${c.issue}</td><td><b>${fmt(c.amount)}</b></td><td>${statusPill(c.status)}</td>
+                <td>${c.status==='Open' ? `
+                  <button class="btn btn-forest btn-sm" data-act="resolve-cmp" data-id="${c.id}" data-type="Credit">Beri Saldo Kredit</button>
+                  <button class="btn btn-danger btn-sm" data-act="resolve-cmp" data-id="${c.id}" data-type="Refund">Refund Kas</button>
+                ` : `<small class="positive"><b>${c.resolution}</b></small>`}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'expenses') {
+    return `
+      <div class="note-box"><b>Kontrol Biaya Koperasi:</b> Setiap biaya yang dimasukkan di sini (Gaji Karyawan, Listrik & Air, Sewa, maupun <b>Biaya Tak Terduga</b>) langsung memotong <b>Laba Bersih Koperasi</b>, memperbarui <b>Estimasi SHU</b> di Executive Overview, dan tercatat otomatis di <b>Double-Entry Ledger</b>.</div>
+      <div class="metric-grid">
+        <div class="metric"><div class="metric-top">Operasional Hub</div><strong>${fmt(fin.directOps)}</strong><small>Kurir, BBM, Kemasan</small></div>
+        <div class="metric"><div class="metric-top">Overhead & Tetap</div><strong class="warn-text">${fmt(fin.overhead)}</strong><small>Gaji, Listrik, Air, Sewa</small></div>
+        <div class="metric"><div class="metric-top">Biaya Tak Terduga</div><strong class="danger-text">${fmt(fin.unexpected)}</strong><small>Perbaikan, Lain-lain, Refund</small></div>
+        <div class="metric"><div class="metric-top">Total Semua Biaya</div><strong>${fmt(fin.totalExpenses)}</strong><small>Otomatis masuk P&L</small></div>
+      </div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="panel-title"><h3>Input Biaya Baru / Biaya Tak Terduga</h3><small>Akses Finance & Super Admin</small></div>
+          <form id="exp-form">
+            <div class="form-grid-2" style="margin-bottom:10px">
+              <div class="field">
+                <label>Kelompok Biaya</label>
+                <select class="select-ui" name="group" style="width:100%">
+                  <option value="Overhead & Tetap">Overhead & Biaya Tetap (Gaji/Listrik/Sewa)</option>
+                  <option value="Biaya Tak Terduga">Biaya Tak Terduga & Lain-lain</option>
+                  <option value="Operasional Hub">Operasional Hub (Kurir/Kemasan)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Kategori Detail</label>
+                <select class="select-ui" name="category" style="width:100%">
+                  <option value="Gaji Karyawan">Gaji Karyawan</option>
+                  <option value="Listrik & Air">Listrik & Air</option>
+                  <option value="Sewa & Internet">Sewa & Internet Hub</option>
+                  <option value="Tak Terduga">Biaya Tak Terduga</option>
+                  <option value="Perawatan & Perbaikan">Perawatan & Perbaikan</option>
+                  <option value="Kurir & BBM">Kurir & BBM</option>
+                  <option value="Kemasan & Es Gel">Kemasan & Es Gel</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid-2" style="margin-bottom:12px">
+              <div class="field"><label>Keterangan Biaya</label><input class="input-ui" name="desc" placeholder="Contoh: Service kulkas chiller / lembur kurir" required></div>
+              <div class="field"><label>Nominal (Rp)</label><input class="input-ui" type="number" name="amount" min="500" placeholder="50000" required></div>
+            </div>
+            <button type="submit" class="btn btn-forest btn-sm">Catat Biaya (Otomatis Update SHU & Ledger)</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title"><h3>Dampak ke Laba Bersih & SHU</h3></div>
+          <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px"><span style="color:var(--muted)">Net Operating Profit (Hub)</span><b>${fmt(fin.netOperatingProfit)}</b></div>
+          <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px"><span style="color:var(--muted)">Dikurangi: Overhead (Gaji, Listrik, dll)</span><b class="danger-text">− ${fmt(fin.overhead)}</b></div>
+          <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px"><span style="color:var(--muted)">Dikurangi: Biaya Tak Terduga & Refund</span><b class="danger-text">− ${fmt(fin.unexpected)}</b></div>
+          <div style="display:flex;justify-content:space-between;padding:12px 0;font-size:15px;color:var(--forest)"><b>Laba Bersih Koperasi (Dasar SHU)</b><b>${fmt(fin.netKoperasi)}</b></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Daftar Seluruh Biaya Tercatat</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>ID</th><th>Tanggal</th><th>Kelompok</th><th>Kategori</th><th>Keterangan</th><th>Nominal</th></tr></thead>
+          <tbody>
+            ${s.expenses.map(e => `<tr><td><b>${e.id}</b></td><td>${e.date}</td><td><span class="status ${e.group==='Biaya Tak Terduga'?'bad':e.group==='Overhead & Tetap'?'wait':'info'}">${e.group}</span></td><td><b>${e.category}</b></td><td>${e.desc}</td><td><b>${fmt(e.amount)}</b></td></tr>`).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'finance') {
+    return `
+      <div class="metric-grid">
+        <div class="metric"><div class="metric-top">Net Operating Profit</div><strong>${fmt(fin.netOperatingProfit)}</strong><small>Setelah HPP & Ops Hub</small></div>
+        <div class="metric"><div class="metric-top">Overhead & Tak Terduga</div><strong class="danger-text">− ${fmt(fin.overhead + fin.unexpected)}</strong><small>Gaji, Listrik & Lain-lain</small></div>
+        <div class="metric"><div class="metric-top">Laba Bersih Koperasi</div><strong class="${fin.netKoperasi>=0?'positive':'danger-text'}">${fmt(fin.netKoperasi)}</strong><small>Dasar Pembagian SHU</small></div>
+        <div class="metric"><div class="metric-top">Cash on Hand (Riil)</div><strong class="${fin.cashOnHand>=0?'positive':'danger-text'}">${fmt(fin.cashOnHand)}</strong><small>Saldo aman rekening</small></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Laporan Laba Rugi Lengkap (P&L Waterfall)</h3><button class="btn btn-outline btn-sm" data-act="pos-tab" data-val="expenses">＋ Input Biaya</button></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Pendapatan Penjualan Lunas (Pre-Order + Walk-In)</span><b>${fmt(fin.revenue)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Pendapatan Ongkos Kirim</span><b>+ ${fmt(fin.deliveryRev)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Dikurangi: HPP Petani (COGS)</span><b>− ${fmt(fin.cogs)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;background:#fafbf9"><b>Gross Profit (Laba Kotor)</b><b class="positive">${fmt(fin.gross)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Dikurangi: Biaya Operasional Hub (Kurir, Kemasan)</span><b>− ${fmt(fin.directOps)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;background:#fafbf9"><b>Net Operating Profit (Laba Operasional Hub)</b><b>${fmt(fin.netOperatingProfit)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Dikurangi: Overhead & Biaya Tetap (Gaji Karyawan, Listrik, Sewa)</span><b class="danger-text">− ${fmt(fin.overhead)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Dikurangi: Biaya Tak Terduga & Refund</span><b class="danger-text">− ${fmt(fin.unexpected)}</b></div>
+        <div style="display:flex;justify-content:space-between;padding:12px 0;font-size:16px;color:var(--forest)"><b>Laba Bersih Koperasi (Dasar Pembagian SHU)</b><b>${fmt(fin.netKoperasi)}</b></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Double-Entry Accounting Ledger (Otomatis Debit / Kredit)</h3><button class="btn btn-outline btn-sm" data-act="export-csv">Export CSV</button></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Waktu</th><th>Ref</th><th>Keterangan</th><th>Akun Debit</th><th>Akun Kredit</th><th>Nominal</th></tr></thead>
+          <tbody>
+            ${s.ledger.map(l => `<tr><td>${l.time}</td><td><b>${l.ref}</b></td><td>${l.desc}</td><td><span class="status">${l.debitAcc}</span></td><td><span class="status info">${l.creditAcc}</span></td><td><b>${fmt(l.amount)}</b></td></tr>`).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'audit') {
+    return `
+      <div class="note-box"><b>Immutable Audit Trail:</b> Setiap perubahan harga, verifikasi pembayaran, QC, dan pencairan dana tercatat permanen untuk akuntabilitas koperasi.</div>
+      <div class="panel">
+        <div class="table-wrap"><table>
+          <thead><tr><th>Waktu</th><th>Aktor</th><th>Aksi</th><th>Detail Perubahan</th></tr></thead>
+          <tbody>
+            ${s.auditLogs.map(a => `<tr><td>${a.time}</td><td><b>${a.actor}</b></td><td><span class="status info">${a.action}</span></td><td>${a.detail}</td></tr>`).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  if (tab === 'orders') {
+    return `<div class="panel"><div class="table-wrap"><table><thead><tr><th>Order</th><th>Channel</th><th>Customer</th><th>Total</th><th>Payment</th><th>Status</th></tr></thead><tbody>${s.orders.map(o=>`<tr><td><b>${o.id}</b></td><td><span class="status info">${o.channel}</span></td><td>${o.customer}</td><td><b>${fmt(o.total)}</b></td><td>${statusPill(o.payment)}</td><td>${statusPill(o.status)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  }
+
+  if (tab === 'payments') {
+    return `<div class="panel"><div class="table-wrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead><tbody>${s.orders.map(o=>`<tr><td><b>${o.id}</b></td><td>${o.customer}</td><td><b>${fmt(o.total)}</b></td><td>${statusPill(o.payment)}</td><td>${o.payment==='Verified'?'<small class="positive"><b>Terkunci</b></small>':`<button class="btn btn-forest btn-sm" data-act="verify" data-id="${o.id}" data-dec="Verified">Verify</button>`}</td></tr>`).join('')}</tbody></table></div></div>`;
+  }
+  return '';
+}
+
+// ================= SUPPLIER PORTAL =================
+const SUP_MENU = [
+  { id: 'quotes', ico: '🔒', label: 'Pengajuan Harga' },
+  { id: 'po', ico: '▤', label: 'Purchase Orders & Cetak' },
+  { id: 'history', ico: '◷', label: 'Pencairan & Debit Note' }
+];
+
+function renderSupplier() {
+  const s = db.get();
+  const sup = s.suppliers.find(x => x.id === ui.supplierId) || s.suppliers[0];
+  const myPOs = s.purchaseOrders.filter(p => p.supplierId === sup.id);
+  const myProds = s.products.filter(p => p.supplierId === sup.id);
+
+  let body = '';
+  if (ui.supTab === 'quotes') {
+    body = `
+      <div class="panel">
+        <div class="panel-title"><h3>Pengajuan Harga Mingguan — ${sup.name}</h3></div>${myProds.length ? '' : '<div class="note-box">Akun terverifikasi. Komoditas Anda akan didaftarkan Tim Operasional.</div>'}
+        <div class="table-wrap"><table>
+          <thead><tr><th>Produk</th><th>Harga Terikat</th><th>Ajukan Harga Baru</th><th>Kuota</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${myProds.map(p => `
+              <tr>
+                <td><b>${p.emoji} ${p.name}</b> (/${p.unit})</td><td><b>${fmt(p.lockedCost)}</b></td>
+                <td><input type="number" class="inline-num" id="sup-cost-${p.id}" value="${p.proposedCost}" step="500"></td>
+                <td><input type="number" class="inline-pct" id="sup-quota-${p.id}" value="${p.quota}"></td>
+                <td>${statusPill(p.lockStatus)}</td>
+                <td><button class="btn btn-forest btn-sm" data-act="sup-quote" data-id="${p.id}">Ajukan Harga</button></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  } else if (ui.supTab === 'po') {
+    body = `
+      <div class="panel">
+        <div class="panel-title"><h3>Purchase Orders dari KOMETA Hub</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>PO</th><th>Produk</th><th>Qty</th><th>Harga Ikat</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody>
+            ${myPOs.map(po => `
+              <tr>
+                <td><b>${po.id}</b></td><td>${po.productName}</td><td><b>${po.qty} ${po.unit}</b></td>
+                <td>${fmt(po.lockedUnitPrice)}</td><td><b>${fmt(po.qty*po.lockedUnitPrice)}</b></td>
+                <td>${statusPill(po.supplierStatus)}</td>
+                <td style="display:flex;gap:5px">
+                  <button class="btn btn-outline btn-sm" data-act="print-po" data-id="${po.id}">Cetak PO</button>
+                  ${po.supplierStatus==='Awaiting'?`<button class="btn btn-forest btn-sm" data-act="sup-confirm" data-id="${po.id}">Konfirmasi</button>`:''}
+                </td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  } else {
+    body = `
+      <div class="panel">
+        <div class="panel-title"><h3>Transparansi Pencairan & Penyesuaian QC</h3></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>PO</th><th>Produk</th><th>Order</th><th>Lolos QC</th><th>Reject (Debit Note)</th><th>Nilai Cair</th><th>Status</th></tr></thead>
+          <tbody>
+            ${myPOs.map(po => {
+              const q = po.hubStatus==='Received'?po.acceptedQty:po.qty;
+              return `<tr><td><b>${po.id}</b></td><td>${po.productName}</td><td>${po.qty}</td><td>${po.hubStatus==='Received'?po.acceptedQty:'-'}</td><td>${po.rejectedQty>0?`<span class="danger-text">-${po.rejectedQty}</span>`:'0'}</td><td><b>${fmt(q*po.lockedUnitPrice)}</b></td><td>${statusPill(po.payoutStatus)}</td></tr>`;
+            }).join('')}
+          </tbody>
+        </table></div>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="app">
+      <aside class="sidebar">
+        <div class="side-brand"><strong>KOMETA PARTNER</strong><span>Supplier workspace</span></div>
+        <div class="side-nav">${SUP_MENU.map(m=>`<button class="${ui.supTab===m.id?'active':''}" data-act="sup-tab" data-val="${m.id}"><span>${m.ico}</span>${m.label}</button>`).join('')}</div>
+      </aside>
+      <main class="main">
+        <div class="main-head">
+          <div><h1>${SUP_MENU.find(m=>m.id===ui.supTab)?.label}</h1><p>${sup.name} · ${sup.bank}</p></div>
+          <button class="btn btn-outline btn-sm" data-act="logout">Keluar</button>
+        </div>
+        ${body}
+      </main>
+    </div>
+  `;
+}
+
+
+// ================= PEMILIK MODAL PORTAL (READ-ONLY + CHAT/COMMENT) =================
+function renderInvestor() {
+  const s = db.get();
+  const fin = db.getFinance();
+  const inv = s.capitalMembers.find(x => x.id === ui.activeInvestorId) || s.capitalMembers[0];
+  const totalModal = s.capitalMembers.reduce((a, x) => a + x.capital, 0);
+  const jasaModalPool = Math.max(0, fin.netKoperasi) * 0.20; // 20% Jasa Modal from SHU
+  const myEstShu = jasaModalPool * (inv.sharePct / 100);
+  const totalPOVal = s.purchaseOrders.reduce((a, p) => a + ((p.hubStatus==='Received'?p.acceptedQty:p.qty) * p.lockedUnitPrice), 0);
+
+  return `
+    <div class="app">
+      <aside class="sidebar">
+        <div class="side-brand"><strong>KOMETA CAPITAL</strong><span>Portal Pemilik Modal (Read-Only)</span></div>
+        <div class="side-label">Hak Akses</div>
+        <div class="side-bottom" style="margin-top:8px;margin-bottom:14px">
+          <b>🔒 Mode Pantau (Read-Only)</b><br>
+          <span style="color:#87a698">Anda dapat memantau pergerakan kas, alokasi modal, laba koperasi, dan memberikan komentar/semangat ke tim operasional.</span>
+        </div>
+        <div class="side-label">Daftar Pemilik Modal</div>
+        <div class="side-nav">
+          ${s.capitalMembers.map(m => `
+            <button class="${m.id===inv.id?'active':''}" data-act="inv-switch" data-val="${m.id}"><span>♙</span>${m.name.split(' (')[0]} (${m.sharePct}%)</button>
+          `).join('')}
+        </div>
+      </aside>
+      <main class="main">
+        <div class="main-head">
+          <div>
+            <h1>Transparansi Modal & Arus Kas Koperasi</h1>
+            <p>Selamat datang, <b>${inv.name}</b> · Porsi Modal: <b>${inv.sharePct}%</b> (${fmt(inv.capital)} dari total ${fmt(totalModal)})</p>
+          </div>
+          <span class="status info">READ-ONLY ACCESS</span>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric"><div class="metric-top">Modal Anda Disetor</div><strong>${fmt(inv.capital)}</strong><small>Porsi ${inv.sharePct}% · Sejak ${inv.joined}</small></div>
+          <div class="metric"><div class="metric-top">Kas Riil di Rekening</div><strong class="positive">${fmt(fin.cashOnHand)}</strong><small>Termasuk modal & deposit mitra</small></div>
+          <div class="metric"><div class="metric-top">Laba Bersih Koperasi</div><strong class="${fin.netKoperasi>=0?'positive':'danger-text'}">${fmt(fin.netKoperasi)}</strong><small>Setelah HPP, Gaji & Listrik</small></div>
+          <div class="metric"><div class="metric-top">Est. Jasa Modal Anda</div><strong class="positive">${fmt(myEstShu)}</strong><small>${inv.sharePct}% dari pool Jasa Modal (20%)</small></div>
+        </div>
+
+        <div class="panel-grid">
+          <div class="panel">
+            <div class="panel-title"><h3>Uangnya Kemana Saja? (Alokasi Dana Riil)</h3><small>Update real-time dari Operations</small></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Pengadaan ke Petani / Supplier (PO)</span><b>${fmt(totalPOVal)}</b></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Operasional Hub (Kurir, BBM, Kemasan)</span><b>${fmt(fin.directOps)}</b></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Overhead & Tetap (Gaji Staf, Listrik, Air)</span><b>${fmt(fin.overhead)}</b></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px"><span>Biaya Tak Terduga & Refund</span><b>${fmt(fin.unexpected)}</b></div>
+            <div style="display:flex;justify-content:space-between;padding:12px 0;font-size:14.5px;color:var(--forest)"><b>Total Saldo Deposit B2B di Koperasi</b><b>${fmt(s.b2bAccounts.reduce((a,x)=>a+x.totalBalance,0))}</b></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title"><h3>Ruang Komentar & Chat Pemilik Modal</h3><small>Beri dukungan atau catatan ke tim</small></div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px">
+              <button class="btn btn-outline btn-sm" data-act="quick-cmt" data-val="Mantap gas terus! 🔥">🔥 Mantap gas!</button>
+              <button class="btn btn-outline btn-sm" data-act="quick-cmt" data-val="Transparansi kasnya keren, lanjutkan 👍">👍 Keren lanjutkan</button>
+              <button class="btn btn-outline btn-sm" data-act="quick-cmt" data-val="Tolong jaga efisiensi biaya operasional ya tim 💪">💪 Jaga efisiensi</button>
+            </div>
+            <form id="inv-comment-form" style="display:flex;gap:8px;margin-bottom:14px">
+              <input class="input-ui" name="comment" placeholder="Tulis komentar atau pesan untuk tim..." required>
+              <button type="submit" class="btn btn-forest btn-sm">Kirim</button>
+            </form>
+            <div style="max-height:220px;overflow-y:auto">
+              ${s.investorComments.map(c => `
+                <div class="activity">
+                  <i class="activity-dot"></i>
+                  <div><b>${c.author} <span style="font-weight:400;color:var(--muted)">· ${c.time}</span></b><div style="font-size:12.5px;margin-top:2px">${c.text}</div></div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title"><h3>Jurnal Arus Kas (Double-Entry Read-Only)</h3><small>Tidak dapat diubah dari portal ini</small></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Waktu</th><th>Ref</th><th>Keterangan</th><th>Debit</th><th>Kredit</th><th>Nominal</th></tr></thead>
+            <tbody>
+              ${s.ledger.map(l => `<tr><td>${l.time}</td><td><b>${l.ref}</b></td><td>${l.desc}</td><td><span class="status">${l.debitAcc}</span></td><td><span class="status info">${l.creditAcc}</span></td><td><b>${fmt(l.amount)}</b></td></tr>`).join('')}
+            </tbody>
+          </table></div>
+        </div>
+      </main>
+    </div>
+  `;
+}
+
+// ================= PRINT MODAL (PACKING SLIP / PO / B2B INVOICE) =================
+function renderPrintModal() {
+  if (!ui.printModal) return '';
+  const { type, data } = ui.printModal;
+  const content = type === 'b2b-inv' ? `
+    <div class="slip-doc">
+      <h4>INVOICE RESMI & BAST B2B — KOMETA</h4>
+      <div style="display:flex;justify-content:space-between;margin:10px 0;padding-bottom:10px;border-bottom:1px solid #cbd5e1">
+        <div><b>${data.id}</b> · ${data.createdAt}<br>Kepada: <b>${data.customer}</b><br><small>${data.address}</small></div>
+        <div style="text-align:right">Status: <b>LUNAS (Auto-Debit Deposit)</b><br>Pajak: <b>Bebas PPN (Bahan Pangan Pokok)</b></div>
+      </div>
+      <table><thead><tr><th>Produk</th><th>Qty</th><th>Harga B2B</th><th>Subtotal</th></tr></thead><tbody>
+        ${data.items.map(i=>`<tr><td><b>${i.name}</b></td><td>${i.qty} ${i.unit}</td><td>${fmt(i.price)}</td><td><b>${fmt(i.price*i.qty)}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div style="display:flex;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px solid #cbd5e1;font-size:14px">
+        <span>Total Nilai Invoice (Hemat Diskon: ${fmt(data.creditUsed)})</span><b>${fmt(data.total)}</b>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:24px;font-size:11px;color:#475569">
+        <div>Diserahkan oleh,<br><br><br><b>KOMETA Hub Bambu Apus</b></div>
+        <div style="text-align:right">Diterima dengan baik (BAST),<br><br><br><b>${data.customer}</b></div>
+      </div>
+    </div>
+  ` : type === 'slip' ? `
+    <div class="slip-doc">
+      <h4>LABEL KEMASAN — KOMETA HUB BAMBU APUS</h4>
+      <div style="display:flex;justify-content:space-between;margin:10px 0;padding-bottom:10px;border-bottom:1px solid #cbd5e1">
+        <div><b>${data.id}</b><br>${data.customer} (${data.phone})</div>
+        <div style="text-align:right"><b>${data.rw} · ${data.deliveryMode}</b><br>${data.rtRw}</div>
+      </div>
+      <div style="margin-bottom:10px"><b>Alamat:</b> ${data.address}</div>
+      <table><thead><tr><th>Checklist Item</th><th>Qty</th></tr></thead><tbody>
+        ${data.items.map(i=>`<tr><td>[ &nbsp; ] ${i.name}</td><td><b>${i.qty} ${i.unit}</b></td></tr>`).join('')}
+      </tbody></table>
+    </div>
+  ` : `
+    <div class="slip-doc">
+      <h4>PURCHASE ORDER RESMI — KOMETA</h4>
+      <div style="display:flex;justify-content:space-between;margin:10px 0;padding-bottom:10px;border-bottom:1px solid #cbd5e1">
+        <div><b>${data.id}</b> (${data.cycle})<br>Mitra: <b>${data.supplierName}</b></div>
+        <div style="text-align:right">Kirim ke: <b>Hub Bambu Apus</b><br>Tanggal: <b>${data.deliveryDate}</b></div>
+      </div>
+      <table><thead><tr><th>Produk</th><th>Qty</th><th>Harga Ikat (Locked)</th><th>Total</th></tr></thead><tbody>
+        <tr><td><b>${data.productName}</b><br><small>${data.notes}</small></td><td>${data.qty} ${data.unit}</td><td>${fmt(data.lockedUnitPrice)}</td><td><b>${fmt(data.qty*data.lockedUnitPrice)}</b></td></tr>
+      </tbody></table>
+    </div>
+  `;
+
+  return `
+    <div class="modal-backdrop open" data-act="close-modal">
+      <div class="modal-box">
+        ${content}
+        <div class="no-print" style="display:flex;justify-content:flex-end;gap:8px;margin-top:16px">
+          <button class="btn btn-outline btn-sm" data-act="close-modal">Tutup</button>
+          <button class="btn btn-forest btn-sm" onclick="window.print()">🖨 Cetak / Simpan PDF</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function buildPage() {
+  const content = ['warga','mitra','supplier'].includes(viewRole()) && !ui.session[viewRole()] ? renderAuth(viewRole()) : ui.shell === 'mart' ? renderMart() : ui.shell === 'pos' ? renderPOS() : ui.shell === 'supplier' ? renderSupplier() : renderInvestor();
+  return renderTopline() + content + renderPrintModal() +
+    `<footer class="footer"><span>© 2026 KOMETA · Agromaritime Enterprise Ecosystem</span><span>Demo presentasi · data contoh</span></footer>` +
+    (ui.toast ? `<div class="toast">${ui.toast}</div>` : '');
+}
+
+// Teks dari pengguna di-escape sebelum masuk HTML (& dibiarkan karena dipakai di nama kategori)
+const escDeep = v => typeof v === 'string' ? v.replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
+  : Array.isArray(v) ? v.map(escDeep)
+  : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k,x]) => [k, escDeep(x)])) : v;
+const fieldKey = el => (el.form?.id || '') + '|' + (el.name || el.id || el.dataset.inp || '');
+const defVal = el => el.tagName === 'SELECT' ? ([...el.options].find(o => o.defaultSelected) || el.options[0])?.value : el.defaultValue;
+
+// Render ulang tanpa menghapus isian, fokus, dan posisi scroll keranjang
+function render() {
+  const root = document.getElementById('app'), fields = () => root.querySelectorAll('input,textarea,select');
+  const act = document.activeElement;
+  const focus = act && act.matches('input,textarea,select') ? { k: fieldKey(act), s: act.selectionStart, e: act.selectionEnd } : null;
+  const drafts = new Map();
+  fields().forEach(el => {
+    if (el.dataset.inp) return;
+    if (el.type === 'checkbox') { if (el.checked) drafts.set(fieldKey(el), { c: true }); return; }
+    if (el.type === 'file') { if (el.files.length) drafts.set(fieldKey(el), { files: el.files }); }
+    else if (el.value !== defVal(el)) drafts.set(fieldKey(el), { v: el.value, d: defVal(el) });
+  });
+  const scroll = root.querySelector('.drawer-body')?.scrollTop || 0;
+  const raw = db.s, modal = ui.printModal, search = ui.search, toast = ui.toast;
+  db.s = escDeep(raw); ui.printModal = escDeep(modal); ui.search = escDeep(search); ui.toast = escDeep(toast);
+  try { root.innerHTML = buildPage(); }
+  finally { db.s = raw; ui.printModal = modal; ui.search = search; ui.toast = toast; }
+  fields().forEach(el => {
+    const d = drafts.get(fieldKey(el));
+    if (d) { if (d.c) el.checked = true; else if (d.files) el.files = d.files; else if (d.d === defVal(el)) el.value = d.v; }
+    if (focus && fieldKey(el) === focus.k) { el.focus({ preventScroll: true }); try { el.setSelectionRange(focus.s, focus.e); } catch (err) {} }
+  });
+  root.querySelectorAll('.table-wrap table').forEach(t => {
+    const heads = [...t.querySelectorAll('thead th')].map(th => th.textContent);
+    t.querySelectorAll('tbody tr').forEach(tr => [...tr.children].forEach((td, i) => td.dataset.label = heads[i] || ''));
+  });
+  root.querySelectorAll('.sidebar').forEach(sb => {
+    sb.classList.toggle('open', !!ui.menuOpen);
+    const now = (sb.querySelector('.side-nav .active')?.textContent || '').replace(/\d+\s*$/, '').trim();
+    sb.insertAdjacentHTML('afterbegin', `<button class="menu-toggle" data-act="menu">${ui.menuOpen ? '✕ Tutup menu' : '☰ Menu · ' + now}</button>`);
+  });
+  const drawer = root.querySelector('.drawer-body'); if (drawer) drawer.scrollTop = scroll;
+}
+
+document.addEventListener('click', e => {
+  if (e.target.dataset.act === 'close-drawer-bg') { ui.cartOpen = false; render(); return; }
+  if (e.target.dataset.act === 'close-modal') { ui.printModal = null; render(); return; }
+  const btn = e.target.closest('[data-act]');
+  if (!btn) return;
+  const a = btn.dataset.act;
+  if (a === 'menu') { ui.menuOpen = !ui.menuOpen; render(); return; }
+  ui.menuOpen = false;
+
+  if (a === 'view') {
+    const v = btn.dataset.val;
+    if (v === 'warga' || v === 'mitra') {
+      const next = v === 'mitra' ? 'b2b' : 'retail';
+      if (next !== ui.buyerMode) { ui.saved[ui.buyerMode] = ui.cart; ui.cart = ui.saved[next] || []; ui.buyerMode = next; }
+      ui.shell = 'mart'; ui.martTab = v === 'mitra' ? 'account' : 'home';
+    } else ui.shell = v;
+    ui.cartOpen = false; render(); window.scrollTo(0, 0);
+  }
+  else if (a === 'reset') {
+    clearTimeout(ui.resetTimer);
+    if (!ui.resetArmed) { ui.resetArmed = true; ui.resetTimer = setTimeout(() => { ui.resetArmed = false; render(); }, 4000); render(); }
+    else { ui.resetArmed = false; db.reset(); ui.cart = []; ui.saved = {}; ui.votes = {}; ui.session = {}; showToast('Data direset.'); }
+  }
+  else if (a === 'backup-json') {
+    const aEl = document.createElement('a');
+    aEl.href = URL.createObjectURL(new Blob([JSON.stringify(db.get(), null, 2)], {type:'application/json'}));
+    aEl.download = 'kometa-backup-data.json'; aEl.click();
+    showToast('Backup seluruh data KOMETA diunduh (.json).');
+  }
+  else if (a === 'mart-tab') { ui.martTab = btn.dataset.val; render(); }
+  else if (a === 'pos-tab') { ui.posTab = btn.dataset.val; render(); }
+  else if (a === 'sup-tab') { ui.supTab = btn.dataset.val; render(); }
+  else if (a === 'toggle-cart') { ui.cartOpen = !ui.cartOpen; render(); }
+  else if (a === 'cat') { ui.cat = btn.dataset.val; render(); }
+  else if (a === 'auth-tab') { ui.authTab = btn.dataset.val; render(); }
+  else if (a === 'demo-login') enter(db.s.accounts.find(x => x.demo && x.role === viewRole()));
+  else if (a === 'logout') { delete ui.session[viewRole()]; ui.cart = []; ui.cartOpen = false; ui.authTab = 'masuk'; render(); }
+  else if (a === 'verify-reg') decideRegistration(btn.dataset.id, btn.dataset.val === 'ok');
+  else if (a === 'vote') { ui.votes[btn.dataset.id] = btn.dataset.val; showToast('Suara tercatat.'); }
+  else if (a === 'rekap-po') {
+    try { const po = db.createFullPO({ productId: btn.dataset.id, qty: btn.dataset.d, notes: 'Dari Rekap Pre-Order' }, ui.role); showToast(`${po.id} diterbitkan ke Supplier!`); }
+    catch (err) { showToast(err.message); }
+  }
+  else if (a === 'b2b-topup') { db.topUpB2B(btn.dataset.id, btn.dataset.amt, ui.role); showToast(`Top-Up ${fmt(btn.dataset.amt)} berhasil & masuk Double-Entry Ledger!`); }
+  else if (a === 'b2b-save') {
+    const id = btn.dataset.id;
+    db.updateB2BConfig(id, document.getElementById('b2b-lock-'+id).value, document.getElementById('b2b-disc-'+id).value, ui.role);
+    showToast('Aturan saldo mengendap & diskon B2B diperbarui!');
+  }
+  else if (a === 'repeat-last') {
+    const { orders, products, customerProfile } = db.get();
+    const last = orders.find(o => o.channel === 'Pre-Order' && o.customer === customerProfile.name);
+    if (ui.buyerMode === 'b2b') showToast('Pesan ulang hanya untuk mode Warga.');
+    else if (last) {
+      ui.cart = last.items.map(i => { const p = products.find(x => x.id === i.productId); return { ...i, price: p.price, cost: p.lockedCost }; });
+      ui.cartOpen = true; showToast('Pesanan terakhir dimuat dengan harga terbaru!');
+    } else showToast('Belum ada pesanan sebelumnya.');
+  }
+  else if (a === 'add') {
+    const p = db.get().products.find(x => x.id === btn.dataset.id);
+    const step = ui.buyerMode === 'b2b' ? 25 : 1;
+    const ex = ui.cart.find(c => c.productId === p.id);
+    if (ex) ex.qty += step; else ui.cart.push({ productId: p.id, name: p.name, price: p.price, cost: p.lockedCost, unit: p.unit, qty: step });
+    showToast(`+${step} ${p.name} masuk keranjang`);
+  }
+  else if (a === 'approve-b2b') {
+    try {
+      const o = db.approveB2BRequest(btn.dataset.id);
+      showToast(`Disetujui! ${o.id} berhasil auto-debit saldo B2B & masuk Operations!`);
+    } catch (err) { showToast(err.message); }
+  }
+  else if (a === 'run-standing') {
+    const st = db.get().standingOrders.find(x => x.id === btn.dataset.id);
+    const p = db.get().products.find(x => x.id === st.productId);
+    if (st && p) {
+      db.submitB2BForApproval({ b2bId: st.b2bId, items: [{ productId: p.id, name: p.name, qty: st.qty, price: p.price, cost: p.lockedCost, unit: p.unit }], notes: `Standing Order (${st.schedule})` });
+      showToast(`Standing Order ${p.name} (${st.qty}) masuk antrean Approval Checker!`);
+    }
+  }
+  else if (a === 'print-b2b-inv') { ui.printModal = { type: 'b2b-inv', data: db.get().orders.find(x => x.id === btn.dataset.id) }; render(); }
+  else if (a === 'inv-switch') { ui.activeInvestorId = btn.dataset.val; render(); }
+  else if (a === 'quick-cmt') {
+    const inv = db.get().capitalMembers.find(x => x.id === ui.activeInvestorId) || db.get().capitalMembers[0];
+    db.addInvestorComment(inv.name, btn.dataset.val);
+    showToast('Komentar terkirim ke tim!');
+  }
+  else if (a === 'add-pkg') {
+    const pkg = db.get().packages.find(x => x.id === btn.dataset.id);
+    pkg.items.forEach(it => {
+      const p = db.get().products.find(x => x.id === it.productId);
+      const ex = ui.cart.find(c => c.productId === p.id);
+      if (ex) ex.qty += it.qty; else ui.cart.push({ productId: p.id, name: p.name, price: p.price, cost: p.lockedCost, unit: p.unit, qty: it.qty });
+    });
+    ui.cartOpen = true; showToast(`${pkg.name} masuk keranjang`);
+  }
+  else if (a === 'qty') {
+    const idx = ui.cart.findIndex(c => c.productId === btn.dataset.id);
+    if (idx >= 0) { ui.cart[idx].qty += Number(btn.dataset.d); if (ui.cart[idx].qty <= 0) ui.cart.splice(idx, 1); render(); }
+  }
+  else if (a === 'report-issue') {
+    const o = db.get().orders.find(x => x.id === btn.dataset.id);
+    if (o) {
+      db.get().complaints.unshift({ id: `CMP-0${db.get().complaints.length+1}`, orderId: o.id, customer: o.customer, issue: "Laporan kualitas / timbangan dari warga", amount: 10000, status: "Open", resolution: "-" });
+      db._save(); showToast('Laporan dikirim ke Operations > After-Sales & Voucher!');
+    }
+  }
+  else if (a === 'lock-price') {
+    const id = btn.dataset.id;
+    const p = db.lockAndPublishPrice(id, document.getElementById('cost-'+id).value, document.getElementById('pct-'+id).value, ui.role);
+    showToast(`Locked & Published: ${p.name} → ${fmt(p.price)}`);
+  }
+  else if (a === 'sup-quote') {
+    const id = btn.dataset.id;
+    db.supplierSubmitQuote(id, document.getElementById('sup-cost-'+id).value, document.getElementById('sup-quota-'+id).value);
+    showToast('Usulan harga dikirim ke KOMETA Operations!');
+  }
+  else if (a === 'qc-receive') {
+    const id = btn.dataset.id;
+    try {
+      db.receiveWithQC(id, document.getElementById('acc-'+id).value, document.getElementById('rej-'+id).value, ui.role);
+      showToast(`QC ${id} dicatat! Tagihan & stok Hub otomatis disesuaikan.`);
+    } catch (err) { showToast(err.message); }
+  }
+  else if (a === 'pay-po') { db.paySupplierPO(btn.dataset.id, ui.role); showToast(`PO ${btn.dataset.id} dicairkan & masuk Jurnal Double-Entry!`); }
+  else if (a === 'walkin-sell') {
+    try { const o = db.processWalkInSale(btn.dataset.id, 1, btn.dataset.pay, ui.role); showToast(`Walk-In ${o.id} berhasil (${fmt(o.total)})!`); }
+    catch (err) { showToast(err.message); }
+  }
+  else if (a === 'resolve-cmp') { db.resolveComplaint(btn.dataset.id, btn.dataset.type, ui.role); showToast(`Komplain diselesaikan (${btn.dataset.type})!`); }
+  else if (a === 'verify') { db.verifyPayment(btn.dataset.id, btn.dataset.dec, ui.role); showToast(`Pembayaran ${btn.dataset.id} diverifikasi & masuk Jurnal!`); }
+  else if (a === 'deliver') {
+    const o = db.get().orders.find(x => x.id === btn.dataset.id);
+    if (o) { o.delivery = 'Delivered'; o.status = 'Delivered'; db._save(); showToast(`Order ${o.id} selesai diantar!`); }
+  }
+  else if (a === 'sup-confirm') {
+    const po = db.get().purchaseOrders.find(x => x.id === btn.dataset.id);
+    if (po) { po.supplierStatus = 'Confirmed'; db._save(); showToast(`${po.id} dikonfirmasi!`); }
+  }
+  else if (a === 'print-slip') { ui.printModal = { type: 'slip', data: db.get().orders.find(x => x.id === btn.dataset.id) }; render(); }
+  else if (a === 'print-po') { ui.printModal = { type: 'po', data: db.get().purchaseOrders.find(x => x.id === btn.dataset.id) }; render(); }
+  else if (a === 'export-csv') {
+    const rows = db.get().ledger.map(l => `${l.time},${l.ref},"${l.desc}",${l.debitAcc},${l.creditAcc},${l.amount}`).join('\n');
+    const aEl = document.createElement('a'); aEl.href = URL.createObjectURL(new Blob([`Time,Ref,Description,Debit,Credit,Amount\n${rows}`], {type:'text/csv'})); aEl.download = 'kometa-double-entry-ledger.csv'; aEl.click();
+    showToast('Jurnal Double-Entry diunduh (CSV).');
+  }
+});
+
+document.addEventListener('input', e => { if (e.target.dataset.inp === 'search') { ui.search = e.target.value; render(); } });
+document.addEventListener('change', e => {
+  const k = e.target.dataset.inp;
+  if (k === 'track') { ui.trackId = e.target.value; render(); }
+  else if (k === 'role') { ui.role = e.target.value; showToast(`Role aktif: ${ui.role}`); }
+  else if (k === 'sup-id') { ui.supplierId = e.target.value; render(); }
+  else if (k === 'deliv-mode') { ui.deliveryMode = e.target.value; render(); }
+  else if (k === 'use-credit') { ui.useCredit = e.target.checked; render(); }
+  else if (k === 'b2b-switch') { ui.activeB2BId = e.target.value; render(); }
+});
+
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  if (!['checkout-form','auth-form'].includes(e.target.id)) e.target.reset();
+  if (e.target.id === 'auth-form') {
+    try { handleAuth(Object.fromEntries(fd)); } catch (err) { showToast(err.message); }
+  } else if (e.target.id === 'checkout-form') {
+    try {
+      const f = fd.get('proof');
+      const o = db.createOrder({
+        customer: fd.get('name'), phone: fd.get('phone'), address: fd.get('address'), rtRw: fd.get('rtRw'),
+        deliveryMode: ui.deliveryMode, useCredit: ui.useCredit, items: ui.cart, proof: f && f.name ? f.name : null
+      });
+      ui.cart = []; ui.cartOpen = false; ui.trackId = o.id; ui.martTab = 'orders';
+      showToast(`Pesanan ${o.id} berhasil dibuat!`);
+    } catch (err) { showToast(err.message); }
+  } else if (e.target.id === 'po-form') {
+    try {
+      const po = db.createFullPO({ productId: fd.get('productId'), qty: fd.get('qty'), notes: fd.get('notes') }, ui.role);
+      showToast(`${po.id} diterbitkan ke Supplier Portal!`);
+    } catch (err) { showToast(err.message); }
+  } else if (e.target.id === 'b2b-checkout-form') {
+    const req = db.submitB2BForApproval({ b2bId: ui.activeB2BId, items: ui.cart, notes: fd.get('notes') });
+    ui.cart = []; ui.cartOpen = false; ui.martTab = 'account';
+    showToast(`${req.id} diajukan ke Checker! Klik Approve di halaman Akun B2B.`);
+  } else if (e.target.id === 'b2b-topup-form') {
+    db.topUpB2B(ui.activeB2BId, fd.get('amount'), 'B2B Self Top-Up');
+    showToast(`Top-Up ${fmt(fd.get('amount'))} berhasil! Saldo Aktif & Double-Entry Ledger terupdate.`);
+  } else if (e.target.id === 'inv-comment-form') {
+    const inv = db.get().capitalMembers.find(x => x.id === ui.activeInvestorId) || db.get().capitalMembers[0];
+    db.addInvestorComment(inv.name, fd.get('comment'));
+    showToast('Pesan pemilik modal terkirim!');
+  } else if (e.target.id === 'exp-form') {
+    const exp = db.addExpense({ group: fd.get('group'), category: fd.get('category'), desc: fd.get('desc'), amount: fd.get('amount') }, ui.role);
+    showToast(`Biaya ${exp.category} (${fmt(exp.amount)}) dicatat! Laba Bersih & SHU otomatis terupdate.`);
+  }
+});
+
+render();
+</script>
+</body>
+</html>
